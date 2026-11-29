@@ -1,10 +1,10 @@
 {
   "origin": "https://astra-education.top",
-  "start": "https://astra-education.top/lite",
+  "start": "https://astra-education.top/",
   "files": [
     {
-      "url": "https://astra-education.top/lite",
-      "file": "ref/lite/index.html",
+      "url": "https://astra-education.top/",
+      "file": "ref/index.html",
       "type": "text/html; charset=utf-8",
       "bytes": 3485
     },
