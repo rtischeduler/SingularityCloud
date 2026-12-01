@@ -1,10 +1,75 @@
 {
- "updated": "2026-11-10T07:20:33.358Z",
+ "updated": "2026-12-01T02:06:27.271Z",
  "games": [
+  {
+   "id": "ss-10-second-ninja-x",
+   "name": "10 Second Ninja X",
+   "icon": null
+  },
+  {
+   "id": "ss-12-labours-of-hercules",
+   "name": "12 Labours of Hercules",
+   "icon": null
+  },
+  {
+   "id": "ss-2-on-2-open-ice-challenge",
+   "name": "2 On 2 Open Ice Challenge",
+   "icon": null
+  },
+  {
+   "id": "ss-2dark",
+   "name": "2Dark",
+   "icon": null
+  },
+  {
+   "id": "69836e73ec46ca67274d4393",
+   "name": "9 Monkeys of Shaolin",
+   "icon": null
+  },
+  {
+   "id": "ss-9-years-of-shadows",
+   "name": "9 Years of Shadows",
+   "icon": null
+  },
+  {
+   "id": "591b1593b25b233ecbcbeb5c",
+   "name": "A New Beginning",
+   "icon": null
+  },
+  {
+   "id": "68fb5ec6ec46cac4f8e21b71",
+   "name": "A Tale for Anna",
+   "icon": null
+  },
+  {
+   "id": "647617d5dda2402d7412336f",
+   "name": "A Tiny Sticker Tale",
+   "icon": null
+  },
   {
    "id": "dg0021",
    "name": "A Way Out",
    "icon": "/cg/sg-dg0021-launch.jpg"
+  },
+  {
+   "id": "68186fb8b945d6e4e3610588",
+   "name": "A-Men",
+   "icon": null
+  },
+  {
+   "id": "6819d235b945d6e4e3614ecc",
+   "name": "A-Men 2",
+   "icon": null
+  },
+  {
+   "id": "6a14060d32113a0d811e8898",
+   "name": "Aaero2",
+   "icon": null
+  },
+  {
+   "id": "ss-abraca-imagic-games",
+   "name": "Abraca: Imagic Games",
+   "icon": null
   },
   {
    "id": "jy0109",
@@ -12,14 +77,94 @@
    "icon": "/cg/sg-jy0109-grid.webp"
   },
   {
+   "id": "6842f9e4269e089ed781ca12",
+   "name": "Achilles: Legends Untold",
+   "icon": null
+  },
+  {
    "id": "68485f1a32113a6f258389e4",
    "name": "Achilles: Survivor",
    "icon": "/cg/achilles-survivor-launch.jpg"
   },
   {
+   "id": "651d3ad1dda24047297d5be5",
+   "name": "Adam's Venture Chronicles",
+   "icon": null
+  },
+  {
+   "id": "65083d2edda24051e3bac546",
+   "name": "Adam's Venture: Origins",
+   "icon": null
+  },
+  {
+   "id": "6267e194dda24039aa756790",
+   "name": "Adventure Llama",
+   "icon": null
+  },
+  {
+   "id": "60b78231dda2404b1611282a",
+   "name": "Adventures of Chris",
+   "icon": null
+  },
+  {
+   "id": "5e4e9f99dda2403b883067f1",
+   "name": "AER: Memories of Old",
+   "icon": null
+  },
+  {
+   "id": "ss-aero-fighters",
+   "name": "Aero Fighters",
+   "icon": null
+  },
+  {
+   "id": "68ee688632113aa4869c313a",
+   "name": "Agatha Christie - Death on the Nile",
+   "icon": null
+  },
+  {
+   "id": "61b0718cdda24036fa193f01",
+   "name": "Agatha Christie - Hercule Poirot: The First Cases",
+   "icon": null
+  },
+  {
+   "id": "659bd2dfdda2404642477c25",
+   "name": "Agatha Christie - Hercule Poirot: The London Case",
+   "icon": null
+  },
+  {
+   "id": "659bf43adda2404642477c2e",
+   "name": "Agatha Christie - Murder on the Orient Express",
+   "icon": null
+  },
+  {
+   "id": "5a8e9858b25b237bd4241388",
+   "name": "Agatha Christie - The ABC Murders",
+   "icon": null
+  },
+  {
+   "id": "67f3d8b7b945d658e6154460",
+   "name": "Aground",
+   "icon": null
+  },
+  {
    "id": "bs0018",
    "name": "AI LIMIT",
    "icon": "/cg/sg-bs0018-launch.webp"
+  },
+  {
+   "id": "5b16845bdda24053731242ac",
+   "name": "Air Duel",
+   "icon": null
+  },
+  {
+   "id": "662fba29dda2406b6437543d",
+   "name": "Airhead",
+   "icon": null
+  },
+  {
+   "id": "65006368dda24071002e77a2",
+   "name": "Airoheart",
+   "icon": null
   },
   {
    "id": "kj0357",
@@ -32,9 +177,44 @@
    "icon": "/cg/sg-jy0362-launch.webp"
   },
   {
+   "id": "68daa58c32113aa4acea9372",
+   "name": "Albatroz",
+   "icon": null
+  },
+  {
+   "id": "62c2dab1dda2403982133562",
+   "name": "Alekhine's Gun",
+   "icon": null
+  },
+  {
+   "id": "62b2ccacdda24042b7ca55b8",
+   "name": "Alfred Hitchcock - Vertigo",
+   "icon": null
+  },
+  {
+   "id": "61967737dda2405e04a5e9b7",
+   "name": "Algo Bot",
+   "icon": null
+  },
+  {
    "id": "5cd14cfbdda24018b4bb3d10",
    "name": "Alien rage",
    "icon": "/cg/alien-rage-launch.jpg"
+  },
+  {
+   "id": "ss-aliens",
+   "name": "Aliens",
+   "icon": null
+  },
+  {
+   "id": "6359485ddda24051986cbcde",
+   "name": "Alpine - The Simulation Game",
+   "icon": null
+  },
+  {
+   "id": "ss-alpine-ski",
+   "name": "Alpine ski",
+   "icon": null
   },
   {
    "id": "kj0177",
@@ -42,9 +222,24 @@
    "icon": "/cg/sg-kj0177-launch.webp"
   },
   {
+   "id": "ss-american-arcadia",
+   "name": "American Arcadia",
+   "icon": null
+  },
+  {
+   "id": "ss-american-fugitive",
+   "name": "American Fugitive",
+   "icon": null
+  },
+  {
    "id": "jy0012",
    "name": "American Fugitive",
    "icon": "/cg/sg-jy0012-grid.jpg"
+  },
+  {
+   "id": "608aaafadda24035f942e357",
+   "name": "Among the Sleep - Enhanced Edition",
+   "icon": null
   },
   {
    "id": "ng_among_us",
@@ -52,14 +247,49 @@
    "icon": "/cg/ng-among-us-launch.jpg"
   },
   {
+   "id": "ss-anarcute",
+   "name": "Anarcute",
+   "icon": null
+  },
+  {
+   "id": "6752c23432113aca2e4b02f8",
+   "name": "Anarkade",
+   "icon": null
+  },
+  {
+   "id": "59ccb8b2b25b23367c5cd92d",
+   "name": "And Yet It Moves",
+   "icon": null
+  },
+  {
+   "id": "67852b5232113a0e5050ef02",
+   "name": "Andro Dunos II",
+   "icon": null
+  },
+  {
    "id": "ng_android",
    "name": "Android",
    "icon": "/cg/ng-android-launch.webp"
   },
   {
-   "id": "60461dd4dda2400c8a96b5e3",
+   "id": "5a8c2327b25b230284c54cea",
+   "name": "Anna's Quest",
+   "icon": null
+  },
+  {
+   "id": "58516c8a59a8c74c36ce8582",
+   "name": "Another World",
+   "icon": null
+  },
+  {
+   "id": "ss-ao-tennis-2",
    "name": "AO Tennis 2",
-   "icon": "/cg/ao-tennis-2-launch.jpg"
+   "icon": null
+  },
+  {
+   "id": "67ed3984ec46ca963e372611",
+   "name": "APICO",
+   "icon": null
   },
   {
    "id": "ng_aptoide",
@@ -67,9 +297,29 @@
    "icon": "/cg/ng-aptoide-launch.jpg"
   },
   {
+   "id": "ss-aqua-jack",
+   "name": "Aqua Jack",
+   "icon": null
+  },
+  {
+   "id": "5d7102fbdda24001e31a85ef",
+   "name": "Aqua Moto Racing Utopia",
+   "icon": null
+  },
+  {
+   "id": "5a3d30f9b25b233f0e233153",
+   "name": "Aragami",
+   "icon": null
+  },
+  {
    "id": "6136196edda24015e18b298b",
    "name": "Arboria",
    "icon": "/cg/arboria-launch.jpg"
+  },
+  {
+   "id": "ss-arcade-paradise",
+   "name": "Arcade Paradise",
+   "icon": null
   },
   {
    "id": "62bc15bddda2403982133368",
@@ -87,13 +337,63 @@
    "icon": "/cg/sg-dg0109-grid.webp"
   },
   {
+   "id": "63933f0edda2407b467a052f",
+   "name": "Arkanoid - Eternal Battle",
+   "icon": null
+  },
+  {
    "id": "dg0054",
    "name": "Arma 3",
    "icon": "/cg/sg-dg0054-launch.webp"
   },
   {
-   "id": "wl-armour-x",
-   "name": "Armour X",
+   "id": "690336beb945d6c0a7a482a9",
+   "name": "Arranger: A Role-Puzzling Adventure",
+   "icon": null
+  },
+  {
+   "id": "67c6d92aec46cac6ac90499a",
+   "name": "Arsene Lupin - Once a Thief",
+   "icon": null
+  },
+  {
+   "id": "5fff2070dda240244565b76e",
+   "name": "Art of Murder - Cards of Destiny",
+   "icon": null
+  },
+  {
+   "id": "6006dafbdda240244565c34e",
+   "name": "Art of Murder - FBI Confidential",
+   "icon": null
+  },
+  {
+   "id": "6183ebcfdda2402619fdf31d",
+   "name": "Ary and the Secret of Seasons",
+   "icon": null
+  },
+  {
+   "id": "64fb17fcdda2400308877098",
+   "name": "Ash of Gods: Redemption",
+   "icon": null
+  },
+  {
+   "id": "64febf99dda2400308877102",
+   "name": "Ash of Gods: The Way",
+   "icon": null
+  },
+  {
+   "id": "5e9868b3dda2403a7f33171c",
+   "name": "Asphalt 8: Airborne",
+   "icon": null
+  },
+  {
+   "id": "5daed27adda240147dd92d8d",
+   "name": "Asphalt 9",
+   "icon": null
+  },
+  {
+   "id": "62bc4e88dda24039821333bd",
+   "name": "Aspire: Ina's Tale",
    "icon": null
   },
   {
@@ -127,9 +427,94 @@
    "icon": "/cg/sg-dg0065-launch.jpg"
   },
   {
+   "id": "69d4e2bf269e0843704dbe59",
+   "name": "Asterigos: Curse of the Stars",
+   "icon": null
+  },
+  {
+   "id": "69144436269e08db5ca6c01e",
+   "name": "Asterix & Obelix - Mission Babylon",
+   "icon": null
+  },
+  {
+   "id": "62220ef8dda2405cf542ab39",
+   "name": "Asterix & Obelix - Slap them All!",
+   "icon": null
+  },
+  {
+   "id": "65806229dda2405deb08017c",
+   "name": "Asterix & Obelix Slap Them All! 2",
+   "icon": null
+  },
+  {
+   "id": "5c9ccc76dda24034ea6bcbbb",
+   "name": "Asterix & Obelix XXL 2",
+   "icon": null
+  },
+  {
+   "id": "5e6b448edda24044d0b39540",
+   "name": "Asterix & Obelix XXL 3 - The Crystal Menhir",
+   "icon": null
+  },
+  {
+   "id": "5fa936cedda240488a72507f",
+   "name": "Asterix & Obelix XXL: Romastered",
+   "icon": null
+  },
+  {
+   "id": "6396eefddda2407b467a0593",
+   "name": "Asterix & Obelix XXXL – The Ram From Hibernia",
+   "icon": null
+  },
+  {
+   "id": "ss-asteroids",
+   "name": "Asteroids",
+   "icon": null
+  },
+  {
+   "id": "66d82693743573b07e43360e",
+   "name": "Athenian Rhapsody",
+   "icon": null
+  },
+  {
+   "id": "ss-atomicrops",
+   "name": "Atomicrops",
+   "icon": null
+  },
+  {
+   "id": "65defccadda2405a28110947",
+   "name": "ATONE: Heart of the Elder Tree",
+   "icon": null
+  },
+  {
    "id": "jy0208",
    "name": "Attack On Titan2",
    "icon": "/cg/sg-jy0208-launch.jpg"
+  },
+  {
+   "id": "5d09e919dda24001ea09836c",
+   "name": "ATV Drift & tricks",
+   "icon": null
+  },
+  {
+   "id": "64d35f28dda2406e41a71ea3",
+   "name": "Aurora: A Child's Journey",
+   "icon": null
+  },
+  {
+   "id": "ss-autonauts",
+   "name": "Autonauts",
+   "icon": null
+  },
+  {
+   "id": "63808b09dda2405e4e19f1e0",
+   "name": "Autonauts vs Piratebots",
+   "icon": null
+  },
+  {
+   "id": "65412bd0dda240560d59538f",
+   "name": "Avatar: The Last Airbender - Quest for Balance",
+   "icon": null
   },
   {
    "id": "607e858cdda2405d3b364da2",
@@ -142,9 +527,74 @@
    "icon": "/cg/awaken-astral-blade-launch.jpg"
   },
   {
+   "id": "69493eef32113af7b713cbdf",
+   "name": "Ayo the Clown",
+   "icon": null
+  },
+  {
+   "id": "6346ced1dda240416b3a061a",
+   "name": "Azkend 2: The World Beneath",
+   "icon": null
+  },
+  {
+   "id": "69b97ce2269e08552e1f8a20",
+   "name": "Aztecs: The Last Sun",
+   "icon": null
+  },
+  {
+   "id": "592c437ab25b2361b7d78431",
+   "name": "Back to Bed",
+   "icon": null
+  },
+  {
+   "id": "6931543a32113af9dc338c73",
+   "name": "Backpack Hero",
+   "icon": null
+  },
+  {
+   "id": "63f7749ddda24075715076e3",
+   "name": "Bad North: Jotunn Edition",
+   "icon": null
+  },
+  {
+   "id": "5b33ceb1dda2406a83487f06",
+   "name": "Badland: Game Of The Year Edition",
+   "icon": null
+  },
+  {
    "id": "kj0283",
    "name": "Baldur's Gate 3",
    "icon": "/cg/sg-kj0283-grid.jpg"
+  },
+  {
+   "id": "5e99465bdda24007d884f572",
+   "name": "Band of Badasses",
+   "icon": null
+  },
+  {
+   "id": "60dec05cdda2405e36998c51",
+   "name": "Bang Bang Racing",
+   "icon": null
+  },
+  {
+   "id": "65d7218edda24071a56b0aed",
+   "name": "Bang-On Balls: Chronicles",
+   "icon": null
+  },
+  {
+   "id": "ss-bank-panic",
+   "name": "Bank Panic",
+   "icon": null
+  },
+  {
+   "id": "634ea019dda24050b4d05e63",
+   "name": "Baseball Riot",
+   "icon": null
+  },
+  {
+   "id": "69f8a881ec46ca77b81b04cf",
+   "name": "Basketball Classics",
+   "icon": null
   },
   {
    "id": "jy0272",
@@ -157,9 +607,49 @@
    "icon": "/cg/sg-jy0273-grid.jpg"
   },
   {
+   "id": "5b1684e9dda24053731242b0",
+   "name": "Battle Chopper",
+   "icon": null
+  },
+  {
+   "id": "ss-battle-circuit",
+   "name": "Battle circuit",
+   "icon": null
+  },
+  {
    "id": "bs0093",
    "name": "Battlefield 6",
    "icon": "/cg/sg-bs0093-launch.webp"
+  },
+  {
+   "id": "697a209d32113acd4dd41475",
+   "name": "BattleJuice Alchemist",
+   "icon": null
+  },
+  {
+   "id": "67f3e5bdb945d658e615467d",
+   "name": "Beans: The Coffee Shop Simulator",
+   "icon": null
+  },
+  {
+   "id": "67ed3ab3269e0806ca43937c",
+   "name": "Beasts of Maravilla Island",
+   "icon": null
+  },
+  {
+   "id": "601c0820dda240066005eadd",
+   "name": "Bee Simulator",
+   "icon": null
+  },
+  {
+   "id": "5852c21059a8c77c087cea0b",
+   "name": "Beholder",
+   "icon": null
+  },
+  {
+   "id": "60c0cd16dda2406ee73f40bb",
+   "name": "Beholder - Blissful Sleep",
+   "icon": null
   },
   {
    "id": "60be2ce8dda2401bab0e40fb",
@@ -167,14 +657,109 @@
    "icon": "/cg/beholder-2-launch.jpg"
   },
   {
+   "id": "68f65dfe269e082f35a224f6",
+   "name": "Beholder 3",
+   "icon": null
+  },
+  {
+   "id": "68f6391932113a6d3a926f96",
+   "name": "Beholder: Conductor",
+   "icon": null
+  },
+  {
+   "id": "6a0c7af4ec46cab554b808b6",
+   "name": "Beneath",
+   "icon": null
+  },
+  {
+   "id": "ss-berzerk",
+   "name": "Berzerk",
+   "icon": null
+  },
+  {
+   "id": "6a3d4b3632113adac4463ab5",
+   "name": "Between Horizons – A Sci-Fi Detective Adventure",
+   "icon": null
+  },
+  {
+   "id": "651adac8dda240020e7ffdf5",
+   "name": "Big Buck Hunter Arcade",
+   "icon": null
+  },
+  {
    "id": "5fc75ac4dda24018fc6c0c04",
    "name": "Biped",
    "icon": "/cg/biped-launch.jpg"
   },
   {
+   "id": "60f7e7b0dda24029311af1ad",
+   "name": "Bite the Bullet",
+   "icon": null
+  },
+  {
+   "id": "59220ee8b25b2378383243e0",
+   "name": "Blackguards",
+   "icon": null
+  },
+  {
+   "id": "591b156ab25b233ecbcbeb5b",
+   "name": "Blackguards 2",
+   "icon": null
+  },
+  {
+   "id": "5f623594dda2406ff05e1172",
+   "name": "Blacksad: Under the Skin",
+   "icon": null
+  },
+  {
+   "id": "633547f9dda24048e6d3f9cf",
+   "name": "Blackwind",
+   "icon": null
+  },
+  {
+   "id": "5b16e379dda240537312466f",
+   "name": "Blade Master",
+   "icon": null
+  },
+  {
+   "id": "670fb45c269e0838b8d0bbd4",
+   "name": "Blade Prince Academy",
+   "icon": null
+  },
+  {
+   "id": "5ee72755dda24017fdf9283d",
+   "name": "Blasphemous",
+   "icon": null
+  },
+  {
    "id": "6722426b743573242fe0b67d",
    "name": "BlazBlue Entropy Effect",
    "icon": "/cg/blazblue-entropy-effect-launch.jpg"
+  },
+  {
+   "id": "ss-blazing-star",
+   "name": "Blazing Star",
+   "icon": null
+  },
+  {
+   "id": "ss-bleep-bloop",
+   "name": "Bleep Bloop",
+   "icon": null
+  },
+  {
+   "id": "6425549cdda2406e03b9bf92",
+   "name": "Block'Em!",
+   "icon": null
+  },
+  {
+   "id": "ss-blood-bros",
+   "name": "Blood Bros",
+   "icon": null
+  },
+  {
+   "id": "60534ba4dda24042460290f7",
+   "name": "Blood Knights",
+   "icon": null
   },
   {
    "id": "67f91366ec46cafe7b990928",
@@ -187,9 +772,39 @@
    "icon": "/cg/sg-jy0080-grid.webp"
   },
   {
+   "id": "6a26d446b945d6a9bcfbc679",
+   "name": "Blossom: The Seed of Life",
+   "icon": null
+  },
+  {
    "id": "bs0021",
    "name": "Blue Prince",
    "icon": "/cg/sg-bs0021-launch.webp"
+  },
+  {
+   "id": "5ba2199fdda2401af3d4d50c",
+   "name": "Bohemian Killing",
+   "icon": null
+  },
+  {
+   "id": "ss-bomber-crew",
+   "name": "Bomber Crew",
+   "icon": null
+  },
+  {
+   "id": "ss-bombfest",
+   "name": "Bombfest",
+   "icon": null
+  },
+  {
+   "id": "ss-bombslinger",
+   "name": "Bombslinger",
+   "icon": null
+  },
+  {
+   "id": "69e78ac2ec46ca8607341c2a",
+   "name": "Bonkies",
+   "icon": null
   },
   {
    "id": "jy0244",
@@ -197,9 +812,59 @@
    "icon": "/cg/sg-jy0244-grid.webp"
   },
   {
+   "id": "67ef8588269e085dc5c19a64",
+   "name": "Botany Manor",
+   "icon": null
+  },
+  {
+   "id": "65d744e7dda24071a56b0b1e",
+   "name": "Boti: Byteland Overclocked",
+   "icon": null
+  },
+  {
+   "id": "6a4379a5ec46cac8cf9a6522",
+   "name": "Bound By Blades",
+   "icon": null
+  },
+  {
+   "id": "5c9ca5d5dda24034ea6bca83",
+   "name": "Bound by Flame",
+   "icon": null
+  },
+  {
+   "id": "5e6a4617dda24044d0b39488",
+   "name": "Bounty Train",
+   "icon": null
+  },
+  {
+   "id": "651ebe25dda24052a547d27a",
+   "name": "Bramble: The Mountain King",
+   "icon": null
+  },
+  {
+   "id": "6819d31eb945d6e4e3614f05",
+   "name": "BRAWL",
+   "icon": null
+  },
+  {
+   "id": "6a6376ae32113a4acf098205",
+   "name": "Bread & Fred",
+   "icon": null
+  },
+  {
+   "id": "ss-bridge-constructor",
+   "name": "Bridge Constructor",
+   "icon": null
+  },
+  {
    "id": "dg0380",
    "name": "Brotato",
    "icon": "/cg/sg-dg0380-launch.webp"
+  },
+  {
+   "id": "ss-bubble-bobble",
+   "name": "Bubble Bobble",
+   "icon": null
   },
   {
    "id": "kj0426",
@@ -207,9 +872,59 @@
    "icon": "/cg/sg-kj0426-grid.jpg"
   },
   {
+   "id": "5f61dbcbdda2406ff05e0e1d",
+   "name": "Bud Spencer & Terence Hill - Slaps And Beans",
+   "icon": null
+  },
+  {
    "id": "kj0135",
    "name": "Builder Simulator",
    "icon": "/cg/sg-kj0135-grid.jpg"
+  },
+  {
+   "id": "6a155a05269e0895ba3ae78a",
+   "name": "Bulwark: Falconeer Chronicles",
+   "icon": null
+  },
+  {
+   "id": "ss-burger-time",
+   "name": "Burger Time",
+   "icon": null
+  },
+  {
+   "id": "ss-burning-fight",
+   "name": "Burning Fight",
+   "icon": null
+  },
+  {
+   "id": "5ffdcb76dda240244565b3c0",
+   "name": "Bus Simulator 18",
+   "icon": null
+  },
+  {
+   "id": "69df86bd269e08141039fedb",
+   "name": "BUTCHER",
+   "icon": null
+  },
+  {
+   "id": "6423fe33dda24050cafb05a1",
+   "name": "Button City",
+   "icon": null
+  },
+  {
+   "id": "ss-cadillacs-and-dinosaurs",
+   "name": "Cadillacs and Dinosaurs",
+   "icon": null
+  },
+  {
+   "id": "67f7c299ec46cafe7b98f2c4",
+   "name": "Calico",
+   "icon": null
+  },
+  {
+   "id": "6329aefedda2401a51398418",
+   "name": "Californium",
+   "icon": null
   },
   {
    "id": "ng_call_of_duty",
@@ -222,14 +937,109 @@
    "icon": "/cg/sg-jy0361-grid.webp"
   },
   {
+   "id": "5b880726dda24039e10c6be2",
+   "name": "Call of Juarez: Gunslinger",
+   "icon": null
+  },
+  {
+   "id": "ss-captain-commando",
+   "name": "Captain Commando",
+   "icon": null
+  },
+  {
+   "id": "58fa09ccb25b2337eec25bc0",
+   "name": "Caravan",
+   "icon": null
+  },
+  {
+   "id": "ss-caravan-sandwitch",
+   "name": "Caravan SandWitch",
+   "icon": null
+  },
+  {
+   "id": "6a354b7d269e08559f0c18c2",
+   "name": "Castle Morihisa",
+   "icon": null
+  },
+  {
+   "id": "633a90e7dda24070f49c8b0c",
+   "name": "Catie in MeowmeowLand",
+   "icon": null
+  },
+  {
    "id": "697c70e9269e087440d107ad",
    "name": "Cats on Duty",
    "icon": "/cg/cats-on-duty-launch.jpg"
   },
   {
+   "id": "ss-centipede",
+   "name": "Centipede",
+   "icon": null
+  },
+  {
+   "id": "5a8c2306b25b230284c54cd4",
+   "name": "Chaos on Deponia",
+   "icon": null
+  },
+  {
+   "id": "585171fc59a8c74c36ce859d",
+   "name": "Chariot",
+   "icon": null
+  },
+  {
+   "id": "653a771ddda24056235afc22",
+   "name": "Charon's Staircase",
+   "icon": null
+  },
+  {
+   "id": "64269fdedda2406e03b9c119",
+   "name": "Chenso Club",
+   "icon": null
+  },
+  {
+   "id": "68558f3e32113a09d113d2d2",
+   "name": "Chernobylite 2: Exclusion Zone",
+   "icon": null
+  },
+  {
+   "id": "6135c461dda24062ceda1cb0",
+   "name": "Chernobylite Complete Edition",
+   "icon": null
+  },
+  {
+   "id": "ss-chess-knights-shinobi",
+   "name": "Chess Knights: Shinobi",
+   "icon": null
+  },
+  {
+   "id": "626be662dda2405e1bcd8243",
+   "name": "Chess Knights: Viking Lands",
+   "icon": null
+  },
+  {
+   "id": "60c20bd3dda2407ee76c979f",
+   "name": "Chicken Police - Paint it RED!",
+   "icon": null
+  },
+  {
    "id": "dg0278",
    "name": "Choo-Choo Charles",
    "icon": "/cg/sg-dg0278-launch.jpg"
+  },
+  {
+   "id": "594927b9b25b231634736417",
+   "name": "Chronology",
+   "icon": null
+  },
+  {
+   "id": "ss-circus-charlie",
+   "name": "Circus Charlie",
+   "icon": null
+  },
+  {
+   "id": "ss-cisco-heat",
+   "name": "Cisco Heat",
+   "icon": null
   },
   {
    "id": "kj0185",
@@ -252,9 +1062,59 @@
    "icon": "/cg/tg-clash-royale-launch.jpg"
   },
   {
+   "id": "606da416dda2400e9cf0cc5e",
+   "name": "Close to the Sun",
+   "icon": null
+  },
+  {
+   "id": "60f922e2dda2405bdf27c67a",
+   "name": "Clouds & Sheep 2",
+   "icon": null
+  },
+  {
+   "id": "60d1fd77dda24029882a2d9c",
+   "name": "Clustertruck",
+   "icon": null
+  },
+  {
+   "id": "6516765cdda240285dc2de6c",
+   "name": "Cobra Kai 2: Dojos Rising",
+   "icon": null
+  },
+  {
    "id": "md0176",
    "name": "COD6 Modern Warfare",
    "icon": "/cg/sg-md0176-grid.webp"
+  },
+  {
+   "id": "ss-coffee-crisis",
+   "name": "Coffee Crisis",
+   "icon": null
+  },
+  {
+   "id": "ss-colorgrid",
+   "name": "ColorGrid",
+   "icon": null
+  },
+  {
+   "id": "61320fbedda24062ceda1c6d",
+   "name": "Company of Crime",
+   "icon": null
+  },
+  {
+   "id": "6511a147dda24064c035fae0",
+   "name": "Conglomerate 451",
+   "icon": null
+  },
+  {
+   "id": "ss-congo-bongo",
+   "name": "Congo Bongo",
+   "icon": null
+  },
+  {
+   "id": "ss-contra",
+   "name": "Contra",
+   "icon": null
   },
   {
    "id": "jy0417",
@@ -267,14 +1127,29 @@
    "icon": "/cg/sg-dg0145-launch.webp"
   },
   {
-   "id": "wl-cs2",
-   "name": "Counter-Strike 2",
+   "id": "ss-coromon",
+   "name": "Coromon",
+   "icon": null
+  },
+  {
+   "id": "5b16e4abdda2405373124673",
+   "name": "Cosmic Cop",
    "icon": null
   },
   {
    "id": "bs0040",
    "name": "Counter-Strike 2 (Steam)",
    "icon": "/cg/sg-bs0040-launch.jpg"
+  },
+  {
+   "id": "670393dc32113ad893e4ffa2",
+   "name": "Crab God",
+   "icon": null
+  },
+  {
+   "id": "ss-cranked-up",
+   "name": "Cranked Up",
+   "icon": null
   },
   {
    "id": "bs0020",
@@ -287,6 +1162,26 @@
    "icon": "/cg/sg-bs0047-grid.jpg"
   },
   {
+   "id": "678629bdb945d6601688c34a",
+   "name": "Crime O'Clock",
+   "icon": null
+  },
+  {
+   "id": "634fa637dda24050b4d05ed2",
+   "name": "Crimsonland",
+   "icon": null
+  },
+  {
+   "id": "678696b3269e0882ba94a849",
+   "name": "Cris Tales",
+   "icon": null
+  },
+  {
+   "id": "603cfd14dda240632ebad8a1",
+   "name": "Crookz - The Big Heist",
+   "icon": null
+  },
+  {
    "id": "jy0146",
    "name": "Cuphead",
    "icon": "/cg/sg-jy0146-launch.webp"
@@ -297,14 +1192,59 @@
    "icon": "/cg/sg-jy0219-grid.webp"
   },
   {
+   "id": "60b9d7eadda2404b16113a47",
+   "name": "Cyber Hook",
+   "icon": null
+  },
+  {
    "id": "jy0354",
    "name": "Cyberpunk 2077",
    "icon": "/cg/sg-jy0354-launch.jpg"
   },
   {
+   "id": "5e79a19ddda2402b36866ad2",
+   "name": "Dakar 18",
+   "icon": null
+  },
+  {
+   "id": "63fdfe3bdda2403be6ccb5e9",
+   "name": "Dandara: Trials of Fear Edition",
+   "icon": null
+  },
+  {
+   "id": "603f4a53dda240632ebae19d",
+   "name": "DARK",
+   "icon": null
+  },
+  {
+   "id": "6708ef14a3e5fc70d8983872",
+   "name": "Dark Sky",
+   "icon": null
+  },
+  {
+   "id": "697c62afec46cac36bdd9074",
+   "name": "Darkestville Castle",
+   "icon": null
+  },
+  {
+   "id": "6270d3ffdda2405e1bcd834b",
+   "name": "Daylife in Japan - Pixel Art Jigsaw Puzzle",
+   "icon": null
+  },
+  {
    "id": "jy0487",
    "name": "Days Gone",
    "icon": "/cg/sg-jy0487-launch.webp"
+  },
+  {
+   "id": "6a841c5132113a1db2126973",
+   "name": "Days of Doom",
+   "icon": null
+  },
+  {
+   "id": "662fa832dda2406b64375431",
+   "name": "DE-EXIT - Eternal Matters",
+   "icon": null
   },
   {
    "id": "jy0013",
@@ -322,9 +1262,24 @@
    "icon": "/cg/sg-kj0615-launch.jpg"
   },
   {
+   "id": "5e5fd8d7dda24001ea295f51",
+   "name": "Dead Synchronicity: Tomorrow Comes Today",
+   "icon": null
+  },
+  {
    "id": "69e0d20ab945d60b62f12442",
    "name": "Deadlink",
    "icon": "/cg/deadlink-launch.jpg"
+  },
+  {
+   "id": "6336e181dda24070f49c8abb",
+   "name": "Death to Spies: Moment of Truth",
+   "icon": null
+  },
+  {
+   "id": "ss-deathbound",
+   "name": "Deathbound",
+   "icon": null
   },
   {
    "id": "kj0035",
@@ -332,19 +1287,109 @@
    "icon": "/cg/sg-kj0035-launch.webp"
   },
   {
-   "id": "60706200dda2403431ca76e7",
-   "name": "Deliver Us The Moon",
-   "icon": "/cg/deliver-us-the-moon-launch.jpg"
+   "id": "59033c67b25b237f4a5753ba",
+   "name": "Decay: The Mare",
+   "icon": null
   },
   {
-   "id": "wl-delta-poly",
-   "name": "Delta Poly",
+   "id": "6984711aec46ca67274d43a7",
+   "name": "Deck of Ashes",
+   "icon": null
+  },
+  {
+   "id": "62b01d5bdda240573d01abc5",
+   "name": "Deep Sky Derelicts",
+   "icon": null
+  },
+  {
+   "id": "65001b34dda240565097f2f4",
+   "name": "Defunct",
+   "icon": null
+  },
+  {
+   "id": "5974c300b25b23531d36c915",
+   "name": "Delicious - Emily's Christmas Carol",
+   "icon": null
+  },
+  {
+   "id": "5974c5e1b25b23531d36c91e",
+   "name": "Delicious - Emily's Home Sweet Home",
+   "icon": null
+  },
+  {
+   "id": "5c584e2ddda2406dc9ecbc9e",
+   "name": "Delicious - Emily's Honeymoon Cruise",
+   "icon": null
+  },
+  {
+   "id": "5c584ee8dda2406dc9ecbcaa",
+   "name": "Delicious - Emily's Hopes and Fears",
+   "icon": null
+  },
+  {
+   "id": "5c584f2adda2406dc9ecbcad",
+   "name": "Delicious - Emily's Message in a Bottle",
+   "icon": null
+  },
+  {
+   "id": "599d6e49b25b235a4a7858bd",
+   "name": "Delicious - Emily's New Beginning",
+   "icon": null
+  },
+  {
+   "id": "5c5851fddda2406dc9ecbcb5",
+   "name": "Delicious - Emily's True Love",
+   "icon": null
+  },
+  {
+   "id": "5c58523edda2406dc9ecbcb7",
+   "name": "Delicious - Emily's Wonder Wedding",
+   "icon": null
+  },
+  {
+   "id": "ss-deliver-us-the-moon",
+   "name": "Deliver Us The Moon",
+   "icon": null
+  },
+  {
+   "id": "698344aeec46ca67274d4388",
+   "name": "Demon Skin",
+   "icon": null
+  },
+  {
+   "id": "605222e0dda240058b2efb61",
+   "name": "Demonicon",
+   "icon": null
+  },
+  {
+   "id": "5ff41f40dda240361d7d2858",
+   "name": "Deponia",
+   "icon": null
+  },
+  {
+   "id": "6005893fdda240244565be21",
+   "name": "Deponia Doomsday",
    "icon": null
   },
   {
    "id": "bs0043",
    "name": "Destiny 2 (Steam)",
    "icon": "/cg/sg-bs0043-launch.jpg"
+  },
+  {
+   "id": "6177a6f2dda24078ac2424cc",
+   "name": "Detective Case and Clown Bot in: Murder in the Hotel Lisbon",
+   "icon": null
+  },
+  {
+   "id": "616d3b87dda2402733ed018a",
+   "name": "Detective Case and Clown Bot in: The Express Killer",
+   "icon": null
+  },
+  {
+   "id": "5ffc4644dda24027df099298",
+   "name": "Devader",
+   "icon": null
   },
   {
    "id": "jy0008",
@@ -362,14 +1407,89 @@
    "icon": "/cg/devil-s-hunt-launch.jpg"
   },
   {
+   "id": "5c063feadda2405ed1e21cae",
+   "name": "Die For Valhalla",
+   "icon": null
+  },
+  {
+   "id": "ss-die-hard-arcade",
+   "name": "Die Hard Arcade",
+   "icon": null
+  },
+  {
+   "id": "ss-dig-dug",
+   "name": "Dig-Dug",
+   "icon": null
+  },
+  {
+   "id": "66e40000269e086d5a78b87e",
+   "name": "Disaster Band",
+   "icon": null
+  },
+  {
    "id": "ng_discord",
    "name": "Discord",
    "icon": "/cg/ng-discord-launch.jpg"
   },
   {
+   "id": "60bf701bdda2401bab0e47bc",
+   "name": "Distrust: Polar Survival",
+   "icon": null
+  },
+  {
+   "id": "60bf86c3dda2401bab0e4e06",
+   "name": "Do Not Feed The Monkeys",
+   "icon": null
+  },
+  {
    "id": "67238893743573242fe0c849",
    "name": "Doctor Who: The Edge of Reality",
    "icon": "/cg/doctor-who-the-edge-of-reality-launch.jpg"
+  },
+  {
+   "id": "672b7e6bec46caa3a21f8ff3",
+   "name": "Doctor Who: The Lonely Assassins",
+   "icon": null
+  },
+  {
+   "id": "ss-dodonpachi",
+   "name": "DoDonPachi",
+   "icon": null
+  },
+  {
+   "id": "5cf90535dda24011e1f6f6f6",
+   "name": "Dogfight 1942",
+   "icon": null
+  },
+  {
+   "id": "6580564adda2405deb080174",
+   "name": "Dolphin Spirit: Ocean Mission",
+   "icon": null
+  },
+  {
+   "id": "5cfe5290dda24001e9de4266",
+   "name": "Doodle Devil",
+   "icon": null
+  },
+  {
+   "id": "5cff8a67dda24001e9de44e9",
+   "name": "Doodle God",
+   "icon": null
+  },
+  {
+   "id": "5cff5a29dda24001e9de43b0",
+   "name": "Doodle God 8-bit Mania",
+   "icon": null
+  },
+  {
+   "id": "5cff976edda24001e9de4607",
+   "name": "Doodle Kingdom",
+   "icon": null
+  },
+  {
+   "id": "5cffb43cdda24001e9de4725",
+   "name": "Doodle Mafia",
+   "icon": null
   },
   {
    "id": "jy0488",
@@ -382,9 +1502,49 @@
    "icon": "/cg/sg-jy0118-grid.webp"
   },
   {
+   "id": "5c585365dda2406dc9ecbcc1",
+   "name": "Double Cross",
+   "icon": null
+  },
+  {
+   "id": "ss-double-dragon",
+   "name": "Double Dragon",
+   "icon": null
+  },
+  {
+   "id": "6788e731269e085e85d4bf53",
+   "name": "Double Dragon Gaiden: Rise Of The Dragons",
+   "icon": null
+  },
+  {
+   "id": "585945a859a8c74080c94baa",
+   "name": "Double Dragon Trilogy",
+   "icon": null
+  },
+  {
    "id": "jy0084",
    "name": "Dragon Ball Z: Kakarot",
    "icon": "/cg/sg-jy0084-grid.webp"
+  },
+  {
+   "id": "ss-dragon-breed",
+   "name": "Dragon Breed",
+   "icon": null
+  },
+  {
+   "id": "6318a4f2dda24041468e87fc",
+   "name": "Dread Templar",
+   "icon": null
+  },
+  {
+   "id": "68f622f3ec46cad0be2b86b9",
+   "name": "DreadOut 2",
+   "icon": null
+  },
+  {
+   "id": "63f4c94adda2407bcc76d7bb",
+   "name": "Dream Cycle",
+   "icon": null
   },
   {
    "id": "kj0141",
@@ -392,9 +1552,49 @@
    "icon": "/cg/sg-kj0141-launch.jpg"
   },
   {
+   "id": "63763b00dda24029fd79444e",
+   "name": "Drone Swarm",
+   "icon": null
+  },
+  {
+   "id": "5f478b80dda24076cd747d94",
+   "name": "Dry Drowning",
+   "icon": null
+  },
+  {
+   "id": "6703f3ad269e08d97b79ffcd",
+   "name": "Duck Paradox",
+   "icon": null
+  },
+  {
+   "id": "5dfa00dcdda24064eb0eb64d",
+   "name": "Dungeon Hunter 4",
+   "icon": null
+  },
+  {
+   "id": "6040e745dda240632ebaf12e",
+   "name": "Dungeons 3",
+   "icon": null
+  },
+  {
+   "id": "ss-dungeons-and-dragons-tower-of-doom",
+   "name": "Dungeons and Dragons: Tower of Doom",
+   "icon": null
+  },
+  {
    "id": "67f777735aa77c7f9145b445",
    "name": "Dustborn",
    "icon": "/cg/dustborn-launch.jpg"
+  },
+  {
+   "id": "ss-dwarf-journey",
+   "name": "Dwarf Journey",
+   "icon": null
+  },
+  {
+   "id": "63456e01dda2402809bec128",
+   "name": "DYSMANTLE",
+   "icon": null
   },
   {
    "id": "ng_fc_mobile",
@@ -407,9 +1607,34 @@
    "icon": "/cg/ng-ufc-launch.jpg"
   },
   {
+   "id": "ss-eagle",
+   "name": "Eagle",
+   "icon": null
+  },
+  {
+   "id": "6086d6f2dda24028c09ad883",
+   "name": "Earthfall",
+   "icon": null
+  },
+  {
    "id": "bs0035",
    "name": "Easy Red 2",
    "icon": "/cg/sg-bs0035-launch.webp"
+  },
+  {
+   "id": "6005935edda240244565be9a",
+   "name": "Edna & Harvey: Harvey's New Eyes",
+   "icon": null
+  },
+  {
+   "id": "5ff464d9dda24027df098712",
+   "name": "Edna & Harvey: The Breakout - Anniversary Edition",
+   "icon": null
+  },
+  {
+   "id": "60c36a8edda2407ee76cb0f8",
+   "name": "El Hijo - A Wild West Tale",
+   "icon": null
   },
   {
    "id": "dg0170",
@@ -417,9 +1642,64 @@
    "icon": "/cg/sg-dg0170-launch.jpg"
   },
   {
+   "id": "650ac070dda2406a546cd48f",
+   "name": "Eldest Souls",
+   "icon": null
+  },
+  {
+   "id": "ss-elevator-action",
+   "name": "Elevator Action",
+   "icon": null
+  },
+  {
+   "id": "662fbaa1dda2406b6437543f",
+   "name": "Endling - Extinction is Forever",
+   "icon": null
+  },
+  {
+   "id": "5ccaa336dda24018b4bb325c",
+   "name": "Enemy front",
+   "icon": null
+  },
+  {
+   "id": "63860aa7dda24021c8b79b24",
+   "name": "Epic Chef",
+   "icon": null
+  },
+  {
+   "id": "595faa10b25b236cae6aefa6",
+   "name": "Epistory - Typing Chronicles",
+   "icon": null
+  },
+  {
+   "id": "648973a9dda240460dc209c3",
+   "name": "Equestrian Training",
+   "icon": null
+  },
+  {
+   "id": "63970811dda2407b467a05b4",
+   "name": "Escape Game - FORT BOYARD 2022",
+   "icon": null
+  },
+  {
+   "id": "ss-eternum-ex",
+   "name": "Eternum Ex",
+   "icon": null
+  },
+  {
+   "id": "647ee62cdda24050436d16cf",
+   "name": "Euro Fishing",
+   "icon": null
+  },
+  {
    "id": "dg0020",
    "name": "Euro Truck Simulator 2",
    "icon": "/cg/sg-dg0020-grid.webp"
+  },
+  {
+   "id": "67ef863f32113a5ab6b4a275",
+   "name": "Evan's Remains",
+   "icon": null
   },
   {
    "id": "580f7d6059a8c7745f9001c7",
@@ -427,9 +1707,104 @@
    "icon": "/cg/event-0-launch.jpg"
   },
   {
+   "id": "ss-everdark-undead-apocalypse",
+   "name": "EVERDARK: Undead Apocalypse",
+   "icon": null
+  },
+  {
+   "id": "65d76159dda24071a56b0b2e",
+   "name": "Everdream Valley",
+   "icon": null
+  },
+  {
+   "id": "5919ba99b25b233ecbcbe9f8",
+   "name": "Evoland",
+   "icon": null
+  },
+  {
+   "id": "5919c18eb25b233ecbcbea03",
+   "name": "Evoland 2",
+   "icon": null
+  },
+  {
+   "id": "ss-excitebike",
+   "name": "Excitebike",
+   "icon": null
+  },
+  {
+   "id": "63ac00f6dda2404f8a05c5aa",
+   "name": "Explodemon",
+   "icon": null
+  },
+  {
+   "id": "5974bc11b25b23531d36c90b",
+   "name": "Fabulous - Angela's Fashion Fever",
+   "icon": null
+  },
+  {
+   "id": "599d7184b25b235a4a7858cb",
+   "name": "Fabulous - Angela's High School Reunion",
+   "icon": null
+  },
+  {
+   "id": "5c585277dda2406dc9ecbcb9",
+   "name": "Fabulous - Angela's Sweet Revenge",
+   "icon": null
+  },
+  {
+   "id": "5c5852afdda2406dc9ecbcbb",
+   "name": "Fabulous - Angela's Wedding Disaster",
+   "icon": null
+  },
+  {
+   "id": "67f77bc48a1d3b9441299c1e",
+   "name": "Fahrenheit: Indigo Prophecy Remastered",
+   "icon": null
+  },
+  {
+   "id": "62d556f1dda24014d2feda9c",
+   "name": "Fall of Light: Darkest Edition",
+   "icon": null
+  },
+  {
+   "id": "6a3d3c40ec46cac8cf9a6492",
+   "name": "Fall of Porcupine",
+   "icon": null
+  },
+  {
+   "id": "616038f7dda2402a6e4f7417",
+   "name": "Fallback",
+   "icon": null
+  },
+  {
+   "id": "642a9fdedda2406e03b9c327",
+   "name": "FALLING OUT",
+   "icon": null
+  },
+  {
    "id": "jy0310",
    "name": "Fallout 4",
    "icon": "/cg/sg-jy0310-launch.webp"
+  },
+  {
+   "id": "679a4b0bb945d65aa5be33b0",
+   "name": "Fantasy Friends",
+   "icon": null
+  },
+  {
+   "id": "679a4c42269e086c3130df2d",
+   "name": "Fantasy Friends: Dream Worlds",
+   "icon": null
+  },
+  {
+   "id": "67a0def632113affbecf2988",
+   "name": "Fantasy Friends: Under The Sea",
+   "icon": null
+  },
+  {
+   "id": "ss-fantasy-zone",
+   "name": "Fantasy Zone",
+   "icon": null
   },
   {
    "id": "md0483",
@@ -452,9 +1827,34 @@
    "icon": "/cg/sg-jy0154-grid.webp"
   },
   {
+   "id": "66deb7e2a3e5fc1646a483e0",
+   "name": "Farmer's Dynasty",
+   "icon": null
+  },
+  {
+   "id": "594120a2b25b231634735d7e",
+   "name": "Farmington Tales",
+   "icon": null
+  },
+  {
+   "id": "5e2ab8ebdda24042b459fded",
+   "name": "Felix The Reaper",
+   "icon": null
+  },
+  {
+   "id": "62c5807edda240446fa78e30",
+   "name": "Fell Seal: Arbiter's Mark",
+   "icon": null
+  },
+  {
    "id": "dg0139",
    "name": "FIFA19",
    "icon": "/cg/sg-dg0139-launch.webp"
+  },
+  {
+   "id": "5a8c3440b25b230284c54cfa",
+   "name": "Figment",
+   "icon": null
   },
   {
    "id": "dg0158",
@@ -467,6 +1867,21 @@
    "icon": "/cg/sg-jy0005-grid.webp"
   },
   {
+   "id": "ss-final-fight",
+   "name": "Final Fight",
+   "icon": null
+  },
+  {
+   "id": "5e8dd197dda2400f6fd28f65",
+   "name": "Fire: Ungh’s Quest",
+   "icon": null
+  },
+  {
+   "id": "6481c5a4dda24006abbc30ec",
+   "name": "Fishing Sim World®: Pro Tour",
+   "icon": null
+  },
+  {
    "id": "68027249ec46ca9f2b5f3ca9",
    "name": "Five Dates",
    "icon": "/cg/five-dates-launch.jpg"
@@ -475,6 +1890,11 @@
    "id": "dg0589",
    "name": "Five Hearts Under One Roof",
    "icon": "/cg/sg-dg0589-launch.jpg"
+  },
+  {
+   "id": "65d76292dda24071a56b0b30",
+   "name": "Flame Keeper",
+   "icon": null
   },
   {
    "id": "6489c64edda240460dc20ade",
@@ -487,9 +1907,34 @@
    "icon": "/cg/flashback-2-launch.jpg"
   },
   {
+   "id": "626b8f65dda2405e1bcd81e5",
+   "name": "Flatland Vol.1",
+   "icon": null
+  },
+  {
+   "id": "626b9fe9dda2405e1bcd820a",
+   "name": "Flatland Vol.2",
+   "icon": null
+  },
+  {
+   "id": "ss-flatland-prologue",
+   "name": "Flatland: Prologue",
+   "icon": null
+  },
+  {
    "id": "dg0022",
    "name": "Fling to Finish",
    "icon": "/cg/sg-dg0022-grid.webp"
+  },
+  {
+   "id": "6788e86632113ae7490e68b8",
+   "name": "Fobia - St. Dinfna Hotel",
+   "icon": null
+  },
+  {
+   "id": "69f31ae7ec46cabc5b901c3d",
+   "name": "Food Truck Chef - Full Course Edition",
+   "icon": null
   },
   {
    "id": "kj0461",
@@ -502,6 +1947,11 @@
    "icon": "/cg/sg-dg0024-launch.jpg"
   },
   {
+   "id": "5c0e6c66dda2401e24843d66",
+   "name": "For The King",
+   "icon": null
+  },
+  {
    "id": "jy0075",
    "name": "For The King",
    "icon": "/cg/sg-jy0075-grid.webp"
@@ -512,9 +1962,39 @@
    "icon": "/cg/sg-jy0196-grid.webp"
   },
   {
+   "id": "65250182dda24005e6367de6",
+   "name": "Forest Grove",
+   "icon": null
+  },
+  {
+   "id": "62a9954ddda24036362dcdba",
+   "name": "Forgive Me Father",
+   "icon": null
+  },
+  {
+   "id": "5d78a3e0dda24035d0284253",
+   "name": "Fort Boyard",
+   "icon": null
+  },
+  {
+   "id": "ss-fort-solis",
+   "name": "Fort Solis",
+   "icon": null
+  },
+  {
+   "id": "613a2173dda2402cfc0e02b2",
+   "name": "Fort Triumph",
+   "icon": null
+  },
+  {
    "id": "ng_fortnite",
    "name": "Fortnite",
    "icon": "/cg/ng-fortnite-launch.jpg"
+  },
+  {
+   "id": "67c8093db945d650d2a32c96",
+   "name": "Fortress Challenge: Fort Boyard",
+   "icon": null
   },
   {
    "id": "jy0541",
@@ -522,9 +2002,99 @@
    "icon": "/cg/sg-jy0541-launch.webp"
   },
   {
+   "id": "66d8638da3e5fc55d3d9530c",
+   "name": "Frogun",
+   "icon": null
+  },
+  {
+   "id": "66d9cbec32113a6bbc0b5cfc",
+   "name": "Frogun Encore",
+   "icon": null
+  },
+  {
+   "id": "63ab08b2dda2404f8a05c50a",
+   "name": "From Space",
+   "icon": null
+  },
+  {
    "id": "dg0533",
    "name": "Frostpunk 2",
    "icon": "/cg/sg-dg0533-launch.webp"
+  },
+  {
+   "id": "ss-galaga-88",
+   "name": "Galaga '88",
+   "icon": null
+  },
+  {
+   "id": "ss-galaxian",
+   "name": "Galaxian",
+   "icon": null
+  },
+  {
+   "id": "ss-gals-panic",
+   "name": "Gals panic",
+   "icon": null
+  },
+  {
+   "id": "ss-gang-wars",
+   "name": "Gang Wars",
+   "icon": null
+  },
+  {
+   "id": "5e9927d8dda24007d884f47b",
+   "name": "Gangstar Vegas",
+   "icon": null
+  },
+  {
+   "id": "679a50d0b945d65aa5be34dc",
+   "name": "Ganryu 2",
+   "icon": null
+  },
+  {
+   "id": "66deb804ec46ca5bae18495b",
+   "name": "Garden Simulator",
+   "icon": null
+  },
+  {
+   "id": "5941065ab25b2363f9f6a2f5",
+   "name": "Gardens Inc 2: The Road to Fame",
+   "icon": null
+  },
+  {
+   "id": "58ef65f5b25b2352fce1c167",
+   "name": "Garfield Kart",
+   "icon": null
+  },
+  {
+   "id": "5e8f0f33dda2400f6fd28fda",
+   "name": "Garfield Kart - Furious Racing",
+   "icon": null
+  },
+  {
+   "id": "68ee61e1ec46ca654d52e07f",
+   "name": "Garfield Kart 2 - All You Can Drift",
+   "icon": null
+  },
+  {
+   "id": "63983f85dda2403d52c05b2f",
+   "name": "Garfield Lasagna Party",
+   "icon": null
+  },
+  {
+   "id": "62222d3edda2406c868930ab",
+   "name": "Gear.Club Unlimited 2 - Ultimate Edition",
+   "icon": null
+  },
+  {
+   "id": "ng_genshin_impact",
+   "name": "Genshin Impact",
+   "icon": null
+  },
+  {
+   "id": "69eb3372b945d6d7a971a073",
+   "name": "Ghost 1.0",
+   "icon": null
   },
   {
    "id": "KJ0019",
@@ -532,9 +2102,24 @@
    "icon": "/cg/sg-KJ0019-launch.jpg"
   },
   {
+   "id": "60df2717dda2405e369995f2",
+   "name": "Giana Sisters: Rise of the Owlverlord",
+   "icon": null
+  },
+  {
+   "id": "59020838b25b235f9fbb00e2",
+   "name": "Giana Sisters: Twisted Dreams",
+   "icon": null
+  },
+  {
    "id": "kj0237",
    "name": "GigaBash",
    "icon": "/cg/sg-kj0237-grid.jpg"
+  },
+  {
+   "id": "ss-god-of-light",
+   "name": "God of Light",
+   "icon": null
   },
   {
    "id": "dg0154",
@@ -547,14 +2132,84 @@
    "icon": "/cg/sg-bs0017-launch.jpg"
   },
   {
+   "id": "6388ade9dda24057a3f4b075",
+   "name": "Going Under",
+   "icon": null
+  },
+  {
    "id": "6018223fdda240541a86f761",
    "name": "Golazo! Soccer League",
    "icon": "/cg/golazo-soccer-league-launch.jpg"
   },
   {
+   "id": "ss-golden-axe-the-revenge-of-death-adder",
+   "name": "Golden Axe: The revenge of Death Adder",
+   "icon": null
+  },
+  {
+   "id": "62bc61efdda24039821333fb",
+   "name": "Golf Club Nostalgia",
+   "icon": null
+  },
+  {
    "id": "65ddaabadda2405a28110802",
    "name": "Golf VS Zombies",
    "icon": "/cg/golf-vs-zombies-launch.jpg"
+  },
+  {
+   "id": "5a0b1f61b25b236d2800e4cf",
+   "name": "Goliath",
+   "icon": null
+  },
+  {
+   "id": "5ff49a01dda24027df09889a",
+   "name": "Gomo",
+   "icon": null
+  },
+  {
+   "id": "5a3d0c63b25b237e08764cb9",
+   "name": "GoNNER",
+   "icon": null
+  },
+  {
+   "id": "66d72b48269e08b454eca965",
+   "name": "GONNER2",
+   "icon": null
+  },
+  {
+   "id": "5a8c231ab25b230284c54cdf",
+   "name": "Goodbye Deponia",
+   "icon": null
+  },
+  {
+   "id": "6516dfc5dda240285dc2df1d",
+   "name": "Goosebumps: The Game",
+   "icon": null
+  },
+  {
+   "id": "67238905269e082bb62aba84",
+   "name": "Gordian Quest",
+   "icon": null
+  },
+  {
+   "id": "ss-gorf",
+   "name": "Gorf",
+   "icon": null
+  },
+  {
+   "id": "6a15597cec46ca42515e8005",
+   "name": "Gori: Cuddly Carnage",
+   "icon": null
+  },
+  {
+   "id": "680b9cb4ec46ca9f2b60b742",
+   "name": "Grabitoons!",
+   "icon": null
+  },
+  {
+   "id": "60410c5fdda240632ebaf446",
+   "name": "Grand Ages: Medieval",
+   "icon": null
   },
   {
    "id": "62b5694ddda240545a5f685f",
@@ -582,9 +2237,64 @@
    "icon": "/cg/sg-dg0129-grid.jpg"
   },
   {
+   "id": "671124e0b945d6a5c71a6282",
+   "name": "Great Houses of Calderia",
+   "icon": null
+  },
+  {
+   "id": "ss-green-beret",
+   "name": "Green Beret",
+   "icon": null
+  },
+  {
+   "id": "69f9d6e232113a6641fafe93",
+   "name": "GRIDbeat!",
+   "icon": null
+  },
+  {
+   "id": "60817743dda24024e09238c0",
+   "name": "GRIP: Combat Racing",
+   "icon": null
+  },
+  {
+   "id": "6aa2a1e032113a77c8342fcf",
+   "name": "Ground Zero Hero",
+   "icon": null
+  },
+  {
+   "id": "6a4657e2ec46ca3f2da2b9d1",
+   "name": "Growth",
+   "icon": null
+  },
+  {
+   "id": "646f6866dda24062b417445c",
+   "name": "GRUNND",
+   "icon": null
+  },
+  {
    "id": "kj0530",
    "name": "GUILTY GEAR -STRIVE-",
    "icon": "/cg/sg-kj0530-launch.jpg"
+  },
+  {
+   "id": "5b16ef14dda24053731246c3",
+   "name": "Gun Force 2",
+   "icon": null
+  },
+  {
+   "id": "ss-gunforce-battle-fire-engulfed-terror-island",
+   "name": "Gunforce - Battle Fire Engulfed Terror Island",
+   "icon": null
+  },
+  {
+   "id": "ss-gunforce-ii",
+   "name": "Gunforce II",
+   "icon": null
+  },
+  {
+   "id": "5ba2189ddda2401af3d4d504",
+   "name": "Guts",
+   "icon": null
   },
   {
    "id": "jy0123",
@@ -597,6 +2307,11 @@
    "icon": "/cg/sg-kj0499-grid.jpg"
   },
   {
+   "id": "62a9f4b3dda24036362dce0d",
+   "name": "Haimrik",
+   "icon": null
+  },
+  {
    "id": "jy0371",
    "name": "Halo: Reach",
    "icon": "/cg/sg-jy0371-launch.webp"
@@ -607,9 +2322,29 @@
    "icon": "/cg/sg-kj0229-launch.jpg"
   },
   {
+   "id": "6509536edda24051e3bac554",
+   "name": "HammerHelm",
+   "icon": null
+  },
+  {
+   "id": "ss-hammerin-harry",
+   "name": "Hammerin' Harry",
+   "icon": null
+  },
+  {
+   "id": "678a79d3b945d6b949f7d4d5",
+   "name": "Hammerwatch II",
+   "icon": null
+  },
+  {
    "id": "jy0172",
    "name": "Hand of Fate 2",
    "icon": "/cg/sg-jy0172-grid.webp"
+  },
+  {
+   "id": "5a269f85b25b233d02944779",
+   "name": "Handball 17",
+   "icon": null
   },
   {
    "id": "5fe074dadda24013a7d3c925",
@@ -617,9 +2352,54 @@
    "icon": "/cg/handball-21-launch.jpg"
   },
   {
+   "id": "69440fe9ec46cac6e76f0d93",
+   "name": "Hannah",
+   "icon": null
+  },
+  {
+   "id": "699dc47032113a6b28474bfb",
+   "name": "Hannah VCR",
+   "icon": null
+  },
+  {
+   "id": "67ceabc9ec46ca3182b495f6",
+   "name": "Harmony's Odyssey",
+   "icon": null
+  },
+  {
+   "id": "66e7d8f632113a1d7bc85647",
+   "name": "Harvest Days: My Dream Farm",
+   "icon": null
+  },
+  {
+   "id": "6a846228b945d67dcca1ded6",
+   "name": "Haunted House",
+   "icon": null
+  },
+  {
+   "id": "6936a81eec46ca05f412b2da",
+   "name": "Havendock",
+   "icon": null
+  },
+  {
    "id": "69de349b269e08141039febf",
    "name": "Heading Out",
    "icon": "/cg/heading-out-launch.jpg"
+  },
+  {
+   "id": "5c5852e8dda2406dc9ecbcbd",
+   "name": "Heart's Medicine - Hospital Heat",
+   "icon": null
+  },
+  {
+   "id": "5974b629b25b23531d36c903",
+   "name": "Heart's Medicine - Time to Heal",
+   "icon": null
+  },
+  {
+   "id": "ss-heavy-smash",
+   "name": "Heavy smash",
+   "icon": null
   },
   {
    "id": "5ba21aa2dda2401af3d4d511",
@@ -627,8 +2407,48 @@
    "icon": "/cg/her-majesty-s-spiffing-launch.jpg"
   },
   {
+   "id": "630f58fedda240437df6e43e",
+   "name": "Hero's Hour",
+   "icon": null
+  },
+  {
+   "id": "6750585db945d604fa6fbaea",
+   "name": "Hex Gambit: Respawned",
+   "icon": null
+  },
+  {
+   "id": "67ceac46ec46ca3182b4960b",
+   "name": "Hexologic",
+   "icon": null
+  },
+  {
+   "id": "ss-hexon",
+   "name": "HexON",
+   "icon": null
+  },
+  {
+   "id": "6708ed46b945d6ef3ee0110e",
+   "name": "Hive Jump 2: Survivors",
+   "icon": null
+  },
+  {
+   "id": "62726ff8dda24036c77998ba",
+   "name": "Ho-Ho-Home Invasion",
+   "icon": null
+  },
+  {
    "id": "kj1227",
    "name": "Hogwarts Legacy",
+   "icon": null
+  },
+  {
+   "id": "6387140ddda2403af08e3797",
+   "name": "Hokko Life",
+   "icon": null
+  },
+  {
+   "id": "635aa33bdda24079a16f5cc1",
+   "name": "Holiday Flight Simulator",
    "icon": null
   },
   {
@@ -642,9 +2462,44 @@
    "icon": "/cg/sg-bs0046-launch.jpg"
   },
   {
+   "id": "60080392dda240244565c6d6",
+   "name": "Holy Potatoes! A Spy Story?!",
+   "icon": null
+  },
+  {
+   "id": "6008383bdda240244565c87f",
+   "name": "Holy Potatoes! A Weapon Shop?!",
+   "icon": null
+  },
+  {
+   "id": "60084837dda240244565ca28",
+   "name": "Holy Potatoes! We’re in Space?!",
+   "icon": null
+  },
+  {
+   "id": "60094220dda240244565cc35",
+   "name": "Holy Potatoes! What the Hell?!",
+   "icon": null
+  },
+  {
    "id": "5fca1378dda2403d7b08a0e5",
    "name": "Home Sweet Home",
    "icon": "/cg/home-sweet-home-launch.jpg"
+  },
+  {
+   "id": "5fdb68e2dda24013a7d3c886",
+   "name": "Home Sweet Home (Ep.2)",
+   "icon": null
+  },
+  {
+   "id": "ss-hook",
+   "name": "Hook",
+   "icon": null
+  },
+  {
+   "id": "62333c6fdda2405db11d33ad",
+   "name": "HordeCore",
+   "icon": null
   },
   {
    "id": "dg0598",
@@ -652,9 +2507,69 @@
    "icon": "/cg/sg-dg0598-launch.webp"
   },
   {
+   "id": "6319db16dda2404ac4cabd18",
+   "name": "Horror Story: Hallowseed",
+   "icon": null
+  },
+  {
+   "id": "6399cd8fdda2405b1dee58a3",
+   "name": "Horse Tales: Emerald Valley Ranch",
+   "icon": null
+  },
+  {
+   "id": "679b330432113a02d0e1455c",
+   "name": "Hot Lap Racing",
+   "icon": null
+  },
+  {
+   "id": "ss-hotshot-racing",
+   "name": "Hotshot Racing",
+   "icon": null
+  },
+  {
+   "id": "6a341224269e08559f0c189d",
+   "name": "House of Legacy",
+   "icon": null
+  },
+  {
    "id": "jy0015",
    "name": "How to Train Your Dragon: Dawn of New Riders",
    "icon": "/cg/sg-jy0015-grid.webp"
+  },
+  {
+   "id": "ss-hue",
+   "name": "Hue",
+   "icon": null
+  },
+  {
+   "id": "6311adacdda240640b380181",
+   "name": "Hundred Days - Winemaking Simulator",
+   "icon": null
+  },
+  {
+   "id": "6011786fdda240263bdffca0",
+   "name": "Hunting Simulator 2",
+   "icon": null
+  },
+  {
+   "id": "65115550dda24064c035f9dd",
+   "name": "HYPERVIOLENT",
+   "icon": null
+  },
+  {
+   "id": "ss-i-am-fish",
+   "name": "I am Fish",
+   "icon": null
+  },
+  {
+   "id": "60c07a8fdda2401bab0e522c",
+   "name": "I am not a Monster: First Contact",
+   "icon": null
+  },
+  {
+   "id": "ss-i-and-me",
+   "name": "I and Me",
+   "icon": null
   },
   {
    "id": "6807517332113a0b10b60bf5",
@@ -662,14 +2577,94 @@
    "icon": "/cg/i-saw-black-clouds-launch.jpg"
   },
   {
+   "id": "5bab3fecdda240385d9e1fb3",
+   "name": "IIN",
+   "icon": null
+  },
+  {
+   "id": "65523baedda2406b6905c099",
+   "name": "Ikonei Island: An Earthlock Adventure",
+   "icon": null
+  },
+  {
+   "id": "5b16f371dda2405373124787",
+   "name": "Image Fight",
+   "icon": null
+  },
+  {
+   "id": "674ecb5eb945d604fa6f9630",
+   "name": "Immortal Realms: Vampire Wars",
+   "icon": null
+  },
+  {
+   "id": "6788ebb532113ae7490e6933",
+   "name": "In Sound Mind",
+   "icon": null
+  },
+  {
+   "id": "ss-in-the-hunt",
+   "name": "In the Hunt",
+   "icon": null
+  },
+  {
+   "id": "5832ccd059a8c728bd48a2c4",
+   "name": "Incredible Dracula: Chasing Love",
+   "icon": null
+  },
+  {
+   "id": "ss-indiana-jones-and-the-temple-of-doom",
+   "name": "Indiana Jones and the Temple of Doom",
+   "icon": null
+  },
+  {
+   "id": "69b97d2fec46caad635da549",
+   "name": "Industry Giant 2",
+   "icon": null
+  },
+  {
+   "id": "6846fe41b945d6912efd906e",
+   "name": "Industry Giant 4.0",
+   "icon": null
+  },
+  {
+   "id": "63491422dda2406be5e5aada",
+   "name": "Infinite Beyond The Mind",
+   "icon": null
+  },
+  {
+   "id": "68108e0ab945d6e4e35f0c32",
+   "name": "Ink Inside",
+   "icon": null
+  },
+  {
    "id": "kj0179",
    "name": "Inside the Backrooms",
    "icon": "/cg/sg-kj0179-launch.webp"
   },
   {
+   "id": "65805b67dda2405deb080175",
+   "name": "Inspector Gadget - MAD Time Party",
+   "icon": null
+  },
+  {
+   "id": "5941247ab25b231634735da7",
+   "name": "Inspector Magnusson: Murder on the Titanic",
+   "icon": null
+  },
+  {
    "id": "ng_instagram",
    "name": "Instagram",
    "icon": "/cg/ng-instagram-launch.jpg"
+  },
+  {
+   "id": "5e396c78dda2402f69c85077",
+   "name": "Intruders: Hide and Seek",
+   "icon": null
+  },
+  {
+   "id": "6329cba4dda2401a5139845b",
+   "name": "Inua - A Story in Ice and Time",
+   "icon": null
   },
   {
    "id": "kj0620",
@@ -682,13 +2677,33 @@
    "icon": "/cg/sg-jy0440-launch.webp"
   },
   {
+   "id": "60e2d2a6dda24002bccddb78",
+   "name": "Jagged Alliance: Rage!",
+   "icon": null
+  },
+  {
    "id": "bs0026",
    "name": "JDM: Japanese Drift Master",
    "icon": "/cg/sg-bs0026-launch.jpg"
   },
   {
-   "id": "wl-jungle",
-   "name": "Jungle",
+   "id": "ss-job-the-leprechaun",
+   "name": "Job the Leprechaun",
+   "icon": null
+  },
+  {
+   "id": "ss-joe-jump",
+   "name": "Joe Jump",
+   "icon": null
+  },
+  {
+   "id": "5c58539edda2406dc9ecbcc3",
+   "name": "Joggernauts",
+   "icon": null
+  },
+  {
+   "id": "5978aedfb25b23325fca78c1",
+   "name": "Journey of a Roach",
    "icon": null
   },
   {
@@ -697,14 +2712,144 @@
    "icon": "/cg/just-cause-3-launch.jpg"
   },
   {
+   "id": "6787b8a2ec46ca60ae2496ea",
+   "name": "Just Cause 4",
+   "icon": null
+  },
+  {
+   "id": "6722444232113a3e1d914905",
+   "name": "KAKU: Ancient Seal",
+   "icon": null
+  },
+  {
+   "id": "69e6263ab945d6d7a9719f2c",
+   "name": "Kamikaze Lassplanes",
+   "icon": null
+  },
+  {
+   "id": "67f92e7232113a5ab6b59bda",
+   "name": "Kana Quest",
+   "icon": null
+  },
+  {
+   "id": "ss-kao-the-kangaroo",
+   "name": "Kao the Kangaroo",
+   "icon": null
+  },
+  {
+   "id": "5db952cedda2404603c15058",
+   "name": "Kao the Kangaroo: Round 2",
+   "icon": null
+  },
+  {
+   "id": "631b40c2dda2404ac4cabd5c",
+   "name": "Kapital: Sparks of Revolution",
+   "icon": null
+  },
+  {
+   "id": "68f25844269e082f35a224ad",
+   "name": "Karate Survivor",
+   "icon": null
+  },
+  {
+   "id": "6a15b9a5269e08de04329e0f",
+   "name": "KARMA: The Dark World",
+   "icon": null
+  },
+  {
    "id": "jy0120",
    "name": "Katana ZERO",
    "icon": "/cg/sg-jy0120-grid.jpg"
   },
   {
+   "id": "69f9d89f269e08f2e5c24c40",
+   "name": "Katanaut",
+   "icon": null
+  },
+  {
+   "id": "5a269c0fb25b233d02944775",
+   "name": "Kathy Rain",
+   "icon": null
+  },
+  {
+   "id": "66d9771a32113a42a0291bd9",
+   "name": "Kawaii Deathu Desu",
+   "icon": null
+  },
+  {
+   "id": "65005acbdda240664c4919e3",
+   "name": "Kaze and the Wild Masks",
+   "icon": null
+  },
+  {
+   "id": "5e187f53dda2400b8784ca2c",
+   "name": "Ken Follett's The Pillars Of The Earth",
+   "icon": null
+  },
+  {
    "id": "60d2fb5fdda24029882a2f30",
    "name": "Kill It With Fire",
    "icon": "/cg/kill-it-with-fire-launch.jpg"
+  },
+  {
+   "id": "ss-king-lucas",
+   "name": "King Lucas",
+   "icon": null
+  },
+  {
+   "id": "6348131edda2405b57f578d0",
+   "name": "King Oddball",
+   "icon": null
+  },
+  {
+   "id": "638e0ec4dda2402cfa86a944",
+   "name": "King of Seas",
+   "icon": null
+  },
+  {
+   "id": "63e516b8dda2403c9423e6cc",
+   "name": "King's Bounty: The Legend",
+   "icon": null
+  },
+  {
+   "id": "66d9cbd7ec46ca18463a60e3",
+   "name": "Kingdom Shell",
+   "icon": null
+  },
+  {
+   "id": "68f636a2269e082f35a224d3",
+   "name": "Kingsgrave",
+   "icon": null
+  },
+  {
+   "id": "ss-knight-swap",
+   "name": "Knight Swap",
+   "icon": null
+  },
+  {
+   "id": "626ff69bdda2405e1bcd831b",
+   "name": "Knight's Retreat",
+   "icon": null
+  },
+  {
+   "id": "ss-knights-of-the-round",
+   "name": "Knights of the Round",
+   "icon": null
+  },
+  {
+   "id": "61a4aafbdda240013e0305af",
+   "name": "Koh-Lanta: The Adventurers",
+   "icon": null
+  },
+  {
+   "id": "5b01d77bdda24039a770d71d",
+   "name": "Koloro",
+   "icon": null
+  },
+  {
+   "id": "ss-kolumno",
+   "name": "Kolumno",
+   "icon": null
   },
   {
    "id": "5e74dd06dda24063a03eba1d",
@@ -717,9 +2862,59 @@
    "icon": "/cg/kopanito-all-stars-soccer-launch.jpg"
   },
   {
+   "id": "63354cfedda24048e6d3f9d4",
+   "name": "Krut: The Mythic Wings",
+   "icon": null
+  },
+  {
+   "id": "5b16f7badda2405373124799",
+   "name": "Kung Fu Master",
+   "icon": null
+  },
+  {
+   "id": "6335935adda2405beb50c6ab",
+   "name": "KungFu Kickball",
+   "icon": null
+  },
+  {
+   "id": "ss-labyrinth-city-pierre-the-maze-detective",
+   "name": "Labyrinth City: Pierre the Maze Detective",
+   "icon": null
+  },
+  {
+   "id": "6a43af2bec46cac8cf9a6529",
+   "name": "Lacuna – A Sci-Fi Noir Adventure",
+   "icon": null
+  },
+  {
+   "id": "ss-lake",
+   "name": "Lake",
+   "icon": null
+  },
+  {
+   "id": "607ef61fdda2402d76311031",
+   "name": "Last Inua",
+   "icon": null
+  },
+  {
+   "id": "682202738a1d3b4593e58e46",
+   "name": "Layers of Fear",
+   "icon": null
+  },
+  {
    "id": "640889f1dda24041ed1ef363",
    "name": "Layers of Fear (2016)",
    "icon": "/cg/layers-of-fear-2016-launch.jpg"
+  },
+  {
+   "id": "6409b5abdda24041ed1ef3fa",
+   "name": "Layers of Fear 2 (2019)",
+   "icon": null
+  },
+  {
+   "id": "59b6ae21b25b234653a34d8e",
+   "name": "Left-Right: The Mansion",
+   "icon": null
   },
   {
    "id": "66d9b8aab945d61df9272223",
@@ -727,14 +2922,64 @@
    "icon": "/cg/legend-bowl-launch.jpg"
   },
   {
-   "id": "5cd97b2adda24051e6b03d74",
+   "id": "ss-legend-of-hero-tonma",
+   "name": "Legend of Hero Tonma",
+   "icon": null
+  },
+  {
+   "id": "62e38735dda24056c73699fc",
+   "name": "Legend of Keepers: Career of a Dungeon Manager",
+   "icon": null
+  },
+  {
+   "id": "6a355dd3b945d6528d17835e",
+   "name": "Legendary Creatures 2",
+   "icon": null
+  },
+  {
+   "id": "ss-legendary-eleven",
    "name": "Legendary Eleven",
-   "icon": "/cg/legendary-eleven-launch.jpg"
+   "icon": null
   },
   {
    "id": "bs0115",
    "name": "LEGO The Incredibles",
    "icon": "/cg/sg-bs0115-launch.webp"
+  },
+  {
+   "id": "692437e7ec46ca478a18900d",
+   "name": "Leif's Adventure: Netherworld Hero",
+   "icon": null
+  },
+  {
+   "id": "67979bff269e0857a8b07991",
+   "name": "Leo: The Firefighter Cat",
+   "icon": null
+  },
+  {
+   "id": "6363e290dda2406e4801d13a",
+   "name": "Life is Strange Remastered",
+   "icon": null
+  },
+  {
+   "id": "6363e867dda2406e4801d145",
+   "name": "Life is Strange: Before the Storm Remastered",
+   "icon": null
+  },
+  {
+   "id": "6365224adda2400d3a9ceffe",
+   "name": "Life is Strange: True Colors",
+   "icon": null
+  },
+  {
+   "id": "6634fffadda24066b733c6bb",
+   "name": "Little Big Workshop",
+   "icon": null
+  },
+  {
+   "id": "651abde2dda240762c98cda9",
+   "name": "Little League World Series Baseball 2022",
+   "icon": null
   },
   {
    "id": "jy0325",
@@ -750,6 +2995,86 @@
    "id": "bs0039",
    "name": "Little Nightmares III",
    "icon": "/cg/sg-bs0039-launch.jpg"
+  },
+  {
+   "id": "6a15592f32113a0d811e88b1",
+   "name": "Log Away",
+   "icon": null
+  },
+  {
+   "id": "6475e5cadda2402d7412331b",
+   "name": "Lonesome Village",
+   "icon": null
+  },
+  {
+   "id": "6a3931d3ec46caac1fe23841",
+   "name": "LONESTAR",
+   "icon": null
+  },
+  {
+   "id": "631b4d3bdda2404ac4cabd90",
+   "name": "Lords and Villeins",
+   "icon": null
+  },
+  {
+   "id": "5c9cd1b4dda24034ea6bcdeb",
+   "name": "Lords of the Fallen",
+   "icon": null
+  },
+  {
+   "id": "6a2ac9a9b945d6b791aad32e",
+   "name": "Lost in Random: The Eternal Die",
+   "icon": null
+  },
+  {
+   "id": "61978130dda2406940f7ce4e",
+   "name": "Lost Words: Beyond the Page",
+   "icon": null
+  },
+  {
+   "id": "65d72049dda24071a56b0ae9",
+   "name": "LOUD: My Road to Fame",
+   "icon": null
+  },
+  {
+   "id": "62b1843edda24030d4d86368",
+   "name": "Lovecraft's Untold Stories",
+   "icon": null
+  },
+  {
+   "id": "6511a598dda24064c035fafb",
+   "name": "Lovecraft's Untold Stories 2",
+   "icon": null
+  },
+  {
+   "id": "613b2d18dda240620f64585c",
+   "name": "Lumberhill",
+   "icon": null
+  },
+  {
+   "id": "66deb82dec46ca5bae184960",
+   "name": "Lumberjack's Dynasty",
+   "icon": null
+  },
+  {
+   "id": "ss-lunar-lux",
+   "name": "Lunar Lux",
+   "icon": null
+  },
+  {
+   "id": "69303fdeec46ca4d087c73f7",
+   "name": "Lyca",
+   "icon": null
+  },
+  {
+   "id": "60b798cddda2404b16112837",
+   "name": "Mable & The Wood",
+   "icon": null
+  },
+  {
+   "id": "61f16ebddda2407949f19506",
+   "name": "Mad Experiments: Escape Room",
+   "icon": null
   },
   {
    "id": "ng_madden",
@@ -772,9 +3097,19 @@
    "icon": "/cg/sg-jy0307-grid.jpg"
   },
   {
+   "id": "67fcc3cd5aa77c6f67f83dd9",
+   "name": "Magical Delicacy",
+   "icon": null
+  },
+  {
    "id": "68011b0232113a0b10b5096b",
    "name": "Maid of Sker",
    "icon": "/cg/maid-of-sker-launch.jpg"
+  },
+  {
+   "id": "ss-mail-time",
+   "name": "Mail Time",
+   "icon": null
   },
   {
    "id": "bs0019",
@@ -782,13 +3117,38 @@
    "icon": "/cg/sg-bs0019-launch.webp"
   },
   {
+   "id": "680b9e2832113ad19ca11a93",
+   "name": "Manitas Kitchen",
+   "icon": null
+  },
+  {
    "id": "kp0213",
    "name": "Manor Lords",
    "icon": "/cg/sg-kp0213-launch.webp"
   },
   {
-   "id": "wl-marvel-rivals",
-   "name": "Marvel Rivals",
+   "id": "5aa16b33b25b2357e721dc99",
+   "name": "Mantis Burn Racing",
+   "icon": null
+  },
+  {
+   "id": "5c34b4ccdda24021dc09563c",
+   "name": "Manual Samuel",
+   "icon": null
+  },
+  {
+   "id": "ss-marble-madness",
+   "name": "Marble Madness",
+   "icon": null
+  },
+  {
+   "id": "5c9cc9badda24034ea6bcba5",
+   "name": "Mars War Logs",
+   "icon": null
+  },
+  {
+   "id": "61b0b381dda2404aa58a03ed",
+   "name": "Marsupilami - Hoobadventure",
    "icon": null
   },
   {
@@ -797,9 +3157,119 @@
    "icon": "/cg/sg-kj0089-launch.jpg"
   },
   {
+   "id": "674db2fab945d604fa6f7c60",
+   "name": "Matchpoint - Tennis Championships",
+   "icon": null
+  },
+  {
+   "id": "ss-max-the-curse-of-brotherhood",
+   "name": "MAX: the Curse of Brotherhood",
+   "icon": null
+  },
+  {
+   "id": "69303f6c32113a4821e47a95",
+   "name": "Mech Havoc",
+   "icon": null
+  },
+  {
+   "id": "ss-mechanic-escape",
+   "name": "Mechanic Escape",
+   "icon": null
+  },
+  {
+   "id": "5f621384dda2406ff05e0f01",
+   "name": "Mega Party - A Tootuff Adventure",
+   "icon": null
+  },
+  {
+   "id": "ss-mega-twins",
+   "name": "Mega Twins",
+   "icon": null
+  },
+  {
+   "id": "ss-megaton-rainfall",
+   "name": "Megaton Rainfall",
+   "icon": null
+  },
+  {
+   "id": "697c63f7269e087440d107aa",
+   "name": "Memory Lost",
+   "icon": null
+  },
+  {
+   "id": "631efaa8dda2401e3c6a5ec7",
+   "name": "Men of War: Assault Squad",
+   "icon": null
+  },
+  {
+   "id": "63e60309dda2401060765664",
+   "name": "Men of War: Condemned Heroes",
+   "icon": null
+  },
+  {
+   "id": "631f33c4dda240250ec55c83",
+   "name": "Men of War: Red Tide",
+   "icon": null
+  },
+  {
+   "id": "631f4a00dda240250ec55ca8",
+   "name": "Men of War: Vietnam",
+   "icon": null
+  },
+  {
+   "id": "ss-metal-slug-6",
+   "name": "Metal Slug 6",
+   "icon": null
+  },
+  {
+   "id": "ss-metal-slug-x",
+   "name": "Metal Slug X",
+   "icon": null
+  },
+  {
+   "id": "ss-metal-tales-overkill",
+   "name": "Metal Tales: Overkill",
+   "icon": null
+  },
+  {
+   "id": "6138b648dda2402cfc0e0237",
+   "name": "Metamorphosis",
+   "icon": null
+  },
+  {
+   "id": "ss-meteoheroes",
+   "name": "MeteoHeroes",
+   "icon": null
+  },
+  {
+   "id": "5e784ca3dda24063a03eba9f",
+   "name": "Metro 2033 Redux",
+   "icon": null
+  },
+  {
+   "id": "61effe70dda2402d1ab48dcf",
+   "name": "Metro Exodus",
+   "icon": null
+  },
+  {
    "id": "6807510132113a0b10b60bd6",
    "name": "Mia and the Dragon Princess",
    "icon": "/cg/mia-and-the-dragon-princess-launch.jpg"
+  },
+  {
+   "id": "6294d9f7dda2401bc3536a57",
+   "name": "Mickey Storm and the Cursed Mask",
+   "icon": null
+  },
+  {
+   "id": "ss-midnight-wanderers-three-wonders",
+   "name": "Midnight Wanderers (Three Wonders)",
+   "icon": null
+  },
+  {
+   "id": "ss-millie",
+   "name": "Millie",
+   "icon": null
   },
   {
    "id": "kj0191",
@@ -817,6 +3287,11 @@
    "icon": "/cg/minion-rush-despicable-me-launch.jpg"
   },
   {
+   "id": "650c0a0adda24005ffe8ef1e",
+   "name": "Miraculous: Rise of the Sphinx",
+   "icon": null
+  },
+  {
    "id": "dg0090",
    "name": "Mirror's Edge Catalyst",
    "icon": "/cg/sg-dg0090-grid.webp"
@@ -827,9 +3302,34 @@
    "icon": "/cg/sg-dg0676-grid.jpg"
   },
   {
+   "id": "5832f60959a8c764c2afbb2c",
+   "name": "MOAI 2: Path to Another World",
+   "icon": null
+  },
+  {
+   "id": "5df8ae02dda24067a1813a5a",
+   "name": "Modern Combat 4: Zero Hour",
+   "icon": null
+  },
+  {
    "id": "591ec03cb25b2321ec3c90ed",
    "name": "Modern Combat 5 Blackout",
    "icon": "/cg/modern-combat-5-blackout-launch.jpg"
+  },
+  {
+   "id": "696f9c38269e081f88108331",
+   "name": "Monstro Maestro",
+   "icon": null
+  },
+  {
+   "id": "ss-moon-cresta",
+   "name": "Moon Cresta",
+   "icon": null
+  },
+  {
+   "id": "ss-moon-patrol",
+   "name": "Moon Patrol",
+   "icon": null
   },
   {
    "id": "67a083d2b945d6f4066eb29a",
@@ -837,9 +3337,29 @@
    "icon": "/cg/morbid-the-lords-of-ire-launch.jpg"
   },
   {
+   "id": "63f8b399dda240757150791a",
+   "name": "Mosaic",
+   "icon": null
+  },
+  {
+   "id": "5d0b7fd7dda240075fbd4f4e",
+   "name": "Moto Racer 4",
+   "icon": null
+  },
+  {
+   "id": "ss-motogp-24",
+   "name": "MotoGP 24",
+   "icon": null
+  },
+  {
    "id": "kj0190",
    "name": "Mount & Blade II: Bannerlord",
    "icon": "/cg/sg-kj0190-grid.jpg"
+  },
+  {
+   "id": "69e2347fec46ca56394b44d4",
+   "name": "MouseCraft",
+   "icon": null
   },
   {
    "id": "627cb93edda24057f2facf18",
@@ -847,9 +3367,124 @@
    "icon": "/cg/moving-out-launch.jpg"
   },
   {
+   "id": "ss-mr-do",
+   "name": "Mr. Do!",
+   "icon": null
+  },
+  {
+   "id": "5c9cc580dda24034ea6bcb9e",
+   "name": "MudRunner",
+   "icon": null
+  },
+  {
+   "id": "57f75c4859a8c731cb3d345c",
+   "name": "Munin",
+   "icon": null
+  },
+  {
+   "id": "62b95a3fdda240545a5f68fa",
+   "name": "Murder Mystery Machine",
+   "icon": null
+  },
+  {
+   "id": "ss-mxgp-2021",
+   "name": "MXGP 2021",
+   "icon": null
+  },
+  {
    "id": "jy0473",
    "name": "My Friend Pedro",
    "icon": "/cg/sg-jy0473-launch.webp"
+  },
+  {
+   "id": "5ecb7664dda2405f4a8b4755",
+   "name": "My Little Pony",
+   "icon": null
+  },
+  {
+   "id": "69c166fb269e08b6df69b061",
+   "name": "My Little Riding Champion",
+   "icon": null
+  },
+  {
+   "id": "60f544a7dda2405a999e6f22",
+   "name": "My Universe - Cooking Star Restaurant",
+   "icon": null
+  },
+  {
+   "id": "6414451adda240679bfe05fe",
+   "name": "My Universe - Doctors & Nurses",
+   "icon": null
+  },
+  {
+   "id": "60f68951dda2405a999e6fd0",
+   "name": "My Universe - Fashion Boutique",
+   "icon": null
+  },
+  {
+   "id": "64147c20dda240679bfe0657",
+   "name": "My Universe - Green Adventure : Farmer Friends",
+   "icon": null
+  },
+  {
+   "id": "641835fedda240428486bf47",
+   "name": "My Universe - Interior Designer",
+   "icon": null
+  },
+  {
+   "id": "60f57acddda2405a999e6f5d",
+   "name": "My Universe - My Baby",
+   "icon": null
+  },
+  {
+   "id": "659ff778dda2406056aaa646",
+   "name": "My Universe - My Baby Dragon",
+   "icon": null
+  },
+  {
+   "id": "60f6d33bdda2405a999e7063",
+   "name": "My Universe - Pet Clinic Cats & Dogs",
+   "icon": null
+  },
+  {
+   "id": "62b5b31edda240545a5f68b5",
+   "name": "My Universe - Puppies & Kittens",
+   "icon": null
+  },
+  {
+   "id": "639c25fcdda24009f496d86c",
+   "name": "My Universe - School Teacher",
+   "icon": null
+  },
+  {
+   "id": "632042c4dda240250ec55cce",
+   "name": "Mystery Castle: The Mirror's Secret",
+   "icon": null
+  },
+  {
+   "id": "5b16faebdda24053731247a2",
+   "name": "Mystic Riders",
+   "icon": null
+  },
+  {
+   "id": "69c100aaec46ca54cd10abb0",
+   "name": "Mythwrecked: Ambrosia Island",
+   "icon": null
+  },
+  {
+   "id": "5e992f7ddda24007d884f49c",
+   "name": "N.O.V.A. 3",
+   "icon": null
+  },
+  {
+   "id": "ss-naheulbeuk-s-dungeon-master",
+   "name": "Naheulbeuk's Dungeon Master",
+   "icon": null
+  },
+  {
+   "id": "61979e08dda2406940f7ce4f",
+   "name": "Nanotale - Typing Chronicles",
+   "icon": null
   },
   {
    "id": "67377bd7b945d6a08c83d2b8",
@@ -862,14 +3497,109 @@
    "icon": "/cg/sg-kj0107-launch.jpg"
   },
   {
+   "id": "68f2131a32113a6d3a926f57",
+   "name": "Necroking",
+   "icon": null
+  },
+  {
+   "id": "65e1e7bedda24066a10bc59a",
+   "name": "Necrosmith",
+   "icon": null
+  },
+  {
+   "id": "68f781e832113a44f478b8ee",
+   "name": "Necrosmith 2",
+   "icon": null
+  },
+  {
+   "id": "63208669dda240250ec55d12",
+   "name": "NecroVisioN",
+   "icon": null
+  },
+  {
+   "id": "63217e01dda24048282d108c",
+   "name": "NecroVisioN: Lost Company",
+   "icon": null
+  },
+  {
    "id": "kj0181",
    "name": "Need for Speed: Payback",
    "icon": "/cg/sg-kj0181-launch.jpg"
   },
   {
+   "id": "60e6bd96dda2402d2f7b0bab",
+   "name": "Neighbours back From Hell",
+   "icon": null
+  },
+  {
+   "id": "ss-neo-drift-out",
+   "name": "Neo Drift Out",
+   "icon": null
+  },
+  {
+   "id": "ss-neo-turf-masters-big-tournament-golf",
+   "name": "Neo Turf Masters / Big Tournament Golf",
+   "icon": null
+  },
+  {
+   "id": "63875ecddda2403af08e3819",
+   "name": "Neon Abyss",
+   "icon": null
+  },
+  {
    "id": "dg0359",
    "name": "Neon Abyss",
    "icon": "/cg/sg-dg0359-launch.jpg"
+  },
+  {
+   "id": "634d62c4dda2402dcf7fa9f9",
+   "name": "Neon Chrome",
+   "icon": null
+  },
+  {
+   "id": "64898292dda240460dc20a09",
+   "name": "New Joe & Mac - Caveman Ninja",
+   "icon": null
+  },
+  {
+   "id": "68f78261269e0804b08e947a",
+   "name": "New Yankee 6: In Pharaoh's Court",
+   "icon": null
+  },
+  {
+   "id": "651a79e7dda240285dc2df7d",
+   "name": "NHRA Championship Drag Racing: Speed For All",
+   "icon": null
+  },
+  {
+   "id": "651c2824dda2402b7100970a",
+   "name": "Nickelodeon All-Star Brawl",
+   "icon": null
+  },
+  {
+   "id": "65531d53dda24041e27b278a",
+   "name": "Nickelodeon All-Star Brawl 2",
+   "icon": null
+  },
+  {
+   "id": "60939414dda24064d7d17b6e",
+   "name": "Nickelodeon Kart Racers 2: Grand Prix",
+   "icon": null
+  },
+  {
+   "id": "651ab79bdda240285dc2e062",
+   "name": "Nickelodeon Kart Racers 3: Slime Speedway",
+   "icon": null
+  },
+  {
+   "id": "5b0c5af9dda2403c7f3c6efc",
+   "name": "Nicky Boom",
+   "icon": null
+  },
+  {
+   "id": "5b0c5c77dda2403c7f3c6f05",
+   "name": "Nicky Boom 2",
+   "icon": null
   },
   {
    "id": "jy0103",
@@ -887,9 +3617,54 @@
    "icon": "/cg/night-call-launch.jpg"
   },
   {
+   "id": "ss-night-slasher",
+   "name": "Night Slasher",
+   "icon": null
+  },
+  {
+   "id": "ss-night-striker",
+   "name": "Night Striker",
+   "icon": null
+  },
+  {
+   "id": "63442fd3dda2402809bec0e6",
+   "name": "Nine Witches: Family Disruption",
+   "icon": null
+  },
+  {
+   "id": "592c3de9b25b2361b7d7841a",
+   "name": "Ninja Pizza Girl",
+   "icon": null
+  },
+  {
+   "id": "ss-ninja-spirit",
+   "name": "Ninja Spirit",
+   "icon": null
+  },
+  {
    "id": "kj0332",
    "name": "Nintendo Star Brawl",
    "icon": "/cg/sg-kj0332-launch.webp"
+  },
+  {
+   "id": "ss-nitro-ball",
+   "name": "Nitro Ball",
+   "icon": null
+  },
+  {
+   "id": "657fff0fdda24020deeaacf6",
+   "name": "Noob - The Factionless",
+   "icon": null
+  },
+  {
+   "id": "63f5da88dda240757150734e",
+   "name": "NORCO",
+   "icon": null
+  },
+  {
+   "id": "5b51a84adda2402fba656b24",
+   "name": "Northgard",
+   "icon": null
   },
   {
    "id": "69d8a250b945d64db232a511",
@@ -902,9 +3677,49 @@
    "icon": "/cg/observer-system-redux-launch.jpg"
   },
   {
+   "id": "6139c3b6dda2402cfc0e028a",
+   "name": "Of Bird and Cage",
+   "icon": null
+  },
+  {
+   "id": "6051b58fdda24022007d6de7",
+   "name": "Of Orcs And Men",
+   "icon": null
+  },
+  {
    "id": "jy0112",
    "name": "Off-Road Heroes 4",
    "icon": "/cg/sg-jy0112-grid.webp"
+  },
+  {
+   "id": "60bddf33dda2403141d092a5",
+   "name": "Offroad Racing - Buggy X ATV X Moto",
+   "icon": null
+  },
+  {
+   "id": "6932abef32113a2e66afe44a",
+   "name": "OlliOlli World",
+   "icon": null
+  },
+  {
+   "id": "5f5208acdda24076cd747fb2",
+   "name": "Omen of Sorrow",
+   "icon": null
+  },
+  {
+   "id": "63e4b507dda2403c9423e6a8",
+   "name": "Omnibion War",
+   "icon": null
+  },
+  {
+   "id": "634ffedbdda2406688392252",
+   "name": "On The Road - Truck Simulator",
+   "icon": null
+  },
+  {
+   "id": "69e626f432113a468b8e80f7",
+   "name": "Once Upon a Jester",
+   "icon": null
   },
   {
    "id": "jy0059",
@@ -922,6 +3737,21 @@
    "icon": "/cg/sg-bs0025-launch.jpg"
   },
   {
+   "id": "6582b054dda2405deb080295",
+   "name": "Operation Wolf Returns: First Mission",
+   "icon": null
+  },
+  {
+   "id": "68fb7385269e087eb4972ff7",
+   "name": "Operation: Polygon Storm",
+   "icon": null
+  },
+  {
+   "id": "6a3d37b8b945d621fac2b357",
+   "name": "Orbital Bullet – The 360° Rogue-lite",
+   "icon": null
+  },
+  {
    "id": "jy0094",
    "name": "Ori and the Blind Forest",
    "icon": "/cg/sg-jy0094-grid.webp"
@@ -932,13 +3762,68 @@
    "icon": "/cg/sg-jy0126-launch.webp"
   },
   {
+   "id": "646f6bfadda24062b4174460",
+   "name": "Orten Was The Case",
+   "icon": null
+  },
+  {
+   "id": "ss-out-of-line",
+   "name": "Out of Line",
+   "icon": null
+  },
+  {
+   "id": "ss-out-run",
+   "name": "Out Run",
+   "icon": null
+  },
+  {
+   "id": "642aa464dda2406e03b9c33d",
+   "name": "Out Zone",
+   "icon": null
+  },
+  {
+   "id": "ss-outcast-second-contact",
+   "name": "Outcast Second Contact",
+   "icon": null
+  },
+  {
+   "id": "ss-outfoxies",
+   "name": "Outfoxies",
+   "icon": null
+  },
+  {
+   "id": "5ee89b56dda2403e97bbc4d1",
+   "name": "Overcooked",
+   "icon": null
+  },
+  {
    "id": "jy0281",
    "name": "Overcooked 2",
    "icon": "/cg/sg-jy0281-launch.webp"
   },
   {
-   "id": "wl-overwatch2",
-   "name": "Overwatch 2",
+   "id": "61af27d3dda240318416355a",
+   "name": "Overcooked! 2",
+   "icon": null
+  },
+  {
+   "id": "6047356edda2406de285951f",
+   "name": "OVERPASS",
+   "icon": null
+  },
+  {
+   "id": "ss-pacland",
+   "name": "Pacland",
+   "icon": null
+  },
+  {
+   "id": "5e9bf1a6dda24007d884f863",
+   "name": "Paddington Run",
+   "icon": null
+  },
+  {
+   "id": "678622f5269e0882ba949b46",
+   "name": "Paleo Pines",
    "icon": null
   },
   {
@@ -952,6 +3837,26 @@
    "icon": null
   },
   {
+   "id": "588f49df59a8c72fd5c80172",
+   "name": "Pan-Pan",
+   "icon": null
+  },
+  {
+   "id": "ss-pang",
+   "name": "Pang",
+   "icon": null
+  },
+  {
+   "id": "58fde0ecb25b231a408aed08",
+   "name": "Pang Adventures",
+   "icon": null
+  },
+  {
+   "id": "ss-pankapu",
+   "name": "Pankapu",
+   "icon": null
+  },
+  {
    "id": "61388ab6dda2402cfc0e0211",
    "name": "Paradise Lost",
    "icon": "/cg/paradise-lost-launch.jpg"
@@ -962,14 +3867,84 @@
    "icon": "/cg/sg-jy0470-launch.jpg"
   },
   {
+   "id": "591ab708b25b233ecbcbea75",
+   "name": "Paws",
+   "icon": null
+  },
+  {
+   "id": "68de305db945d6198f46f1d8",
+   "name": "Perennial Order",
+   "icon": null
+  },
+  {
+   "id": "662fa847dda2406b64375432",
+   "name": "PERISH",
+   "icon": null
+  },
+  {
+   "id": "6063434ddda2407d03034820",
+   "name": "Persephone",
+   "icon": null
+  },
+  {
    "id": "jy0017",
    "name": "PES 2017",
    "icon": "/cg/sg-jy0017-grid.webp"
   },
   {
+   "id": "68daa5a5269e0877d392280d",
+   "name": "Petit Island",
+   "icon": null
+  },
+  {
+   "id": "591ed746b25b2321ec3c910f",
+   "name": "Pid",
+   "icon": null
+  },
+  {
+   "id": "60c1c2addda2407ee76c8fc5",
+   "name": "Pile Up! Box by Box",
+   "icon": null
+  },
+  {
+   "id": "ss-pirates",
+   "name": "Pirates",
+   "icon": null
+  },
+  {
+   "id": "6ad0e5e732113a86f0095edb",
+   "name": "Pixel Washer (Early Access)",
+   "icon": null
+  },
+  {
+   "id": "66d6bf26743573b07e430efe",
+   "name": "Pizza Possum",
+   "icon": null
+  },
+  {
+   "id": "62793421dda24022b067f816",
+   "name": "PLANET ALPHA",
+   "icon": null
+  },
+  {
+   "id": "642bd164dda240664201b051",
+   "name": "Planet Cube: Edge",
+   "icon": null
+  },
+  {
+   "id": "67ceaaf5ec46ca3182b495d1",
+   "name": "Planetiles",
+   "icon": null
+  },
+  {
    "id": "kj0529",
    "name": "Platform 8",
    "icon": "/cg/sg-kj0529-launch.jpg"
+  },
+  {
+   "id": "6924381bb945d6f02dd25729",
+   "name": "Pool Party",
+   "icon": null
   },
   {
    "id": "kj0137",
@@ -992,8 +3967,98 @@
    "icon": "/cg/sg-dg0730-launch.jpg"
   },
   {
-   "id": "wl-pubg",
-   "name": "PUBG: BATTLEGROUNDS",
+   "id": "ss-porcunipine",
+   "name": "Porcunipine",
+   "icon": null
+  },
+  {
+   "id": "6048e7acdda2407dd07d7a16",
+   "name": "Port Royale 4",
+   "icon": null
+  },
+  {
+   "id": "605366dadda240424602944a",
+   "name": "Praetorians - HD Remaster",
+   "icon": null
+  },
+  {
+   "id": "6925ace6b945d6f02dd25763",
+   "name": "Primal Planet",
+   "icon": null
+  },
+  {
+   "id": "67ef8b11b945d658e614aeca",
+   "name": "Princess Farmer",
+   "icon": null
+  },
+  {
+   "id": "5ffc59f1dda24027df09929d",
+   "name": "Pro Fishing Simulator",
+   "icon": null
+  },
+  {
+   "id": "5ff336a2dda240361d7d26d8",
+   "name": "Professor Rubik's Brain Fitness",
+   "icon": null
+  },
+  {
+   "id": "679b4dd2ec46caeaf83f52cb",
+   "name": "Projection: First Light",
+   "icon": null
+  },
+  {
+   "id": "5c177bbfdda240670a397b85",
+   "name": "Pumped BMX +",
+   "icon": null
+  },
+  {
+   "id": "5b7c0329dda2404289b1cbb0",
+   "name": "Pure Farming 2018",
+   "icon": null
+  },
+  {
+   "id": "ss-puzzle-bobble",
+   "name": "Puzzle Bobble",
+   "icon": null
+  },
+  {
+   "id": "670946e0ec46ca7346005f11",
+   "name": "Q.U.B.E: Director's Cut",
+   "icon": null
+  },
+  {
+   "id": "6709470574357328082f39b4",
+   "name": "Q.U.B.E. 10th Anniversary",
+   "icon": null
+  },
+  {
+   "id": "670922e5ec46ca7346005bea",
+   "name": "Q.U.B.E. 2",
+   "icon": null
+  },
+  {
+   "id": "679a51d8269e086c3130e02f",
+   "name": "Quadroids",
+   "icon": null
+  },
+  {
+   "id": "ss-r-type",
+   "name": "R-Type",
+   "icon": null
+  },
+  {
+   "id": "5b16fc64dda24053731247ac",
+   "name": "R-Type Leo",
+   "icon": null
+  },
+  {
+   "id": "60c71157dda2407ee76cba25",
+   "name": "Rad Rodgers - Radical Edition",
+   "icon": null
+  },
+  {
+   "id": "69f0cbf9b945d61767758e4e",
+   "name": "Radiant: Guardians of Light",
    "icon": null
   },
   {
@@ -1002,9 +4067,39 @@
    "icon": "/cg/sg-kj0209-launch.webp"
   },
   {
+   "id": "60422f78dda2400c8a96adc4",
+   "name": "Railway Empire",
+   "icon": null
+  },
+  {
+   "id": "ss-rainbow-island",
+   "name": "Rainbow Island",
+   "icon": null
+  },
+  {
+   "id": "ss-rally-x",
+   "name": "Rally X",
+   "icon": null
+  },
+  {
+   "id": "ss-rambo-3",
+   "name": "Rambo 3",
+   "icon": null
+  },
+  {
    "id": "kj0085",
    "name": "Ranch Simulator22",
    "icon": "/cg/sg-kj0085-launch.webp"
+  },
+  {
+   "id": "5e393661dda2402f69c85008",
+   "name": "Randal's Monday",
+   "icon": null
+  },
+  {
+   "id": "ss-rastan",
+   "name": "Rastan",
+   "icon": null
   },
   {
    "id": "kj0287",
@@ -1012,9 +4107,79 @@
    "icon": "/cg/sg-kj0287-launch.jpg"
   },
   {
+   "id": "63286481dda24048282d117a",
+   "name": "Re-Legion",
+   "icon": null
+  },
+  {
+   "id": "67fe59be269e081390d42148",
+   "name": "RE:CALL",
+   "icon": null
+  },
+  {
+   "id": "66180978dda24017f9a7197b",
+   "name": "Ready, Steady, Ship!",
+   "icon": null
+  },
+  {
+   "id": "68dd2c1d269e08e5f4ede1b9",
+   "name": "Real Farm – Gold Edition",
+   "icon": null
+  },
+  {
+   "id": "63638977dda2405a9865dcb8",
+   "name": "Real Football 21",
+   "icon": null
+  },
+  {
+   "id": "6321a2b2dda24048282d10b8",
+   "name": "Realpolitiks",
+   "icon": null
+  },
+  {
+   "id": "6321d193dda24048282d10f9",
+   "name": "Realpolitiks II",
+   "icon": null
+  },
+  {
    "id": "bs0095",
    "name": "Red Dead Redemption",
    "icon": "/cg/sg-bs0095-launch.webp"
+  },
+  {
+   "id": "613b777adda24067ff35ff78",
+   "name": "Red Wings: Aces of the Sky",
+   "icon": null
+  },
+  {
+   "id": "63778d14dda24029fd7944a8",
+   "name": "Red Wings: American Aces",
+   "icon": null
+  },
+  {
+   "id": "69831bfb269e08c59afef73a",
+   "name": "Redeemer: Enhanced Edition",
+   "icon": null
+  },
+  {
+   "id": "635bf114dda24079a16f5d53",
+   "name": "Reign: Conflict of Nations",
+   "icon": null
+  },
+  {
+   "id": "6a31553b32113aca8bf49f7f",
+   "name": "Reignbreaker",
+   "icon": null
+  },
+  {
+   "id": "6331a0c0dda2405e201f5490",
+   "name": "Renoir",
+   "icon": null
+  },
+  {
+   "id": "5832efab59a8c763c07498de",
+   "name": "Rescue Team 5",
+   "icon": null
   },
   {
    "id": "jy0040",
@@ -1032,9 +4197,29 @@
    "icon": "/cg/sg-jy0235-launch.webp"
   },
   {
+   "id": "6703923232113ad893e4ff92",
+   "name": "Reus 2",
+   "icon": null
+  },
+  {
+   "id": "62c2ec84dda240398213357d",
+   "name": "Reverie Knights Tactics",
+   "icon": null
+  },
+  {
+   "id": "60f81e14dda24030fecc953c",
+   "name": "REZ PLZ",
+   "icon": null
+  },
+  {
    "id": "69d4e5e4b945d63c5657245f",
    "name": "Rhythm Sprout: Sick Beats & Bad Sweets",
    "icon": "/cg/rhythm-sprout-sick-beats-bad-sweets-launch.jpg"
+  },
+  {
+   "id": "ss-rime",
+   "name": "RIME",
+   "icon": null
   },
   {
    "id": "60a271f4dda240723f23f1fa",
@@ -1047,9 +4232,24 @@
    "icon": "/cg/sg-jy0121-grid.jpg"
   },
   {
+   "id": "68f9fc8ab945d6a1236fcb40",
+   "name": "Robin Hood: Country Heroes",
+   "icon": null
+  },
+  {
+   "id": "63e35d94dda2406e27106720",
+   "name": "Robin's Island Adventure",
+   "icon": null
+  },
+  {
    "id": "ng_roblox",
    "name": "Roblox",
    "icon": "/cg/tg-roblox-launch.jpg"
+  },
+  {
+   "id": "ss-robocop",
+   "name": "Robocop",
+   "icon": null
   },
   {
    "id": "ng_rocket_league",
@@ -1057,13 +4257,48 @@
    "icon": "/cg/ng-rocket-league-launch.jpg"
   },
   {
+   "id": "60e5b5d3dda2402d2f7b034f",
+   "name": "Rogue Stormers",
+   "icon": null
+  },
+  {
+   "id": "6509befedda2406a546cd427",
+   "name": "Röki",
+   "icon": null
+  },
+  {
    "id": "69329d81ec46ca52fe56359d",
    "name": "Rollerdrome",
    "icon": "/cg/rollerdrome-launch.jpg"
   },
   {
-   "id": "wl-roughneck-rumble",
-   "name": "Roughneck Rumble",
+   "id": "ss-rolling-thunder",
+   "name": "Rolling Thunder",
+   "icon": null
+  },
+  {
+   "id": "69c28dc2269e08b6df69b0bd",
+   "name": "Roombattle",
+   "icon": null
+  },
+  {
+   "id": "5bf6603cdda240385ca12ce5",
+   "name": "Rugby 18",
+   "icon": null
+  },
+  {
+   "id": "5f59f9dadda240351f3e3a34",
+   "name": "Rugby 20",
+   "icon": null
+  },
+  {
+   "id": "68fa566eec46ca9467d0eff4",
+   "name": "Rune Lord",
+   "icon": null
+  },
+  {
+   "id": "594126f3b25b231634735db1",
+   "name": "Runefall",
    "icon": null
   },
   {
@@ -1072,9 +4307,44 @@
    "icon": "/cg/sg-bs0022-launch.webp"
   },
   {
+   "id": "5c5c0435dda2407f11796d71",
+   "name": "Ryse: Son of Rome",
+   "icon": null
+  },
+  {
+   "id": "6422a94fdda24050cafb0549",
+   "name": "Rytmos",
+   "icon": null
+  },
+  {
+   "id": "67a23a72ec46caced921c71b",
+   "name": "Saga of Sins",
+   "icon": null
+  },
+  {
+   "id": "64ff071fdda2404174efb3a3",
+   "name": "Saint Kotar",
+   "icon": null
+  },
+  {
    "id": "5e789e43dda24063a03ebaa6",
    "name": "Saints Row IV",
    "icon": "/cg/saints-row-iv-launch.jpg"
+  },
+  {
+   "id": "5e78cdfcdda2402b36866a98",
+   "name": "Saints Row: Gat out of Hell",
+   "icon": null
+  },
+  {
+   "id": "62bee7f9dda2403982133520",
+   "name": "SAMUDRA",
+   "icon": null
+  },
+  {
+   "id": "ss-samurai-riot",
+   "name": "Samurai Riot",
+   "icon": null
   },
   {
    "id": "dg0419",
@@ -1082,9 +4352,39 @@
    "icon": "/cg/sg-dg0419-launch.webp"
   },
   {
+   "id": "65ef000cdda2405ec922c1de",
+   "name": "SANYA",
+   "icon": null
+  },
+  {
+   "id": "6a26d5e432113a2eaccf967c",
+   "name": "Scale the Depths",
+   "icon": null
+  },
+  {
+   "id": "62348709dda2400b7c68416b",
+   "name": "SCARF",
+   "icon": null
+  },
+  {
    "id": "bs0024",
    "name": "Schedule 1",
    "icon": "/cg/sg-bs0024-launch.webp"
+  },
+  {
+   "id": "679a523832113a02d0e12a14",
+   "name": "Sclash",
+   "icon": null
+  },
+  {
+   "id": "ss-scourgebringer",
+   "name": "ScourgeBringer",
+   "icon": null
+  },
+  {
+   "id": "659c20acdda2404642477cc3",
+   "name": "Scrap Riders",
+   "icon": null
   },
   {
    "id": "kj0222",
@@ -1092,9 +4392,49 @@
    "icon": "/cg/sg-kj0222-grid.jpg"
   },
   {
+   "id": "59c8fb0eb25b232fd8c869c5",
+   "name": "Seasons after Fall",
+   "icon": null
+  },
+  {
+   "id": "ss-sebastien-loeb-rally-evo",
+   "name": "Sébastien Loeb Rally EVO",
+   "icon": null
+  },
+  {
+   "id": "632871b1dda24048282d11c8",
+   "name": "Secret Government",
+   "icon": null
+  },
+  {
+   "id": "6936f137ec46cab47b99d676",
+   "name": "Seeds of Calamity",
+   "icon": null
+  },
+  {
    "id": "jy0038",
    "name": "Sekiro: Shadows Die Twice",
    "icon": "/cg/sg-jy0038-grid.jpg"
+  },
+  {
+   "id": "66d8732ba3e5fc55d3d954d9",
+   "name": "Sense - 不祥的预感: A Cyberpunk Ghost Story",
+   "icon": null
+  },
+  {
+   "id": "ss-serial-cleaner",
+   "name": "Serial Cleaner",
+   "icon": null
+  },
+  {
+   "id": "69b9568fec46caad635da53c",
+   "name": "Serum: Toxic Survival",
+   "icon": null
+  },
+  {
+   "id": "69f9bf19269e08d72705a7bb",
+   "name": "Shadow of the Orient",
+   "icon": null
   },
   {
    "id": "68b5b49cec46cabc2c3845b9",
@@ -1102,9 +4442,129 @@
    "icon": "/cg/shadow-of-the-tomb-raider-launch.jpg"
   },
   {
+   "id": "5e187f77dda2400b8784ca2d",
+   "name": "Shadow Tactics: Blades of the Shogun",
+   "icon": null
+  },
+  {
+   "id": "604a22fedda240450346c9e2",
+   "name": "Shadows: Awakening",
+   "icon": null
+  },
+  {
+   "id": "5e968474dda2403a7f3316fe",
+   "name": "Shaq-Fu: A Legend Reborn",
+   "icon": null
+  },
+  {
+   "id": "5e985fe4dda2403a7f331714",
+   "name": "Shark Dash",
+   "icon": null
+  },
+  {
+   "id": "66de9eecb945d6179c6ca710",
+   "name": "SHEEPO",
+   "icon": null
+  },
+  {
+   "id": "59147977b25b235be283b837",
+   "name": "Shelter",
+   "icon": null
+  },
+  {
+   "id": "591443d8b25b235be283b7f7",
+   "name": "Shelter 2",
+   "icon": null
+  },
+  {
+   "id": "638f57c2dda2403c58b76feb",
+   "name": "Sheltered",
+   "icon": null
+  },
+  {
+   "id": "ss-shinobi",
+   "name": "Shinobi",
+   "icon": null
+  },
+  {
+   "id": "ss-shock-troopers",
+   "name": "Shock Troopers",
+   "icon": null
+  },
+  {
+   "id": "66991577a3e5fce3fe8c5d11",
+   "name": "Shogun Showdown",
+   "icon": null
+  },
+  {
+   "id": "59086a3fb25b237f4a57558a",
+   "name": "Shooting Stars!",
+   "icon": null
+  },
+  {
+   "id": "6932e5c6b945d633449c182d",
+   "name": "Siegeturtle",
+   "icon": null
+  },
+  {
+   "id": "5a8c2b6db25b230284c54cf5",
+   "name": "Silence",
+   "icon": null
+  },
+  {
    "id": "kj0531",
    "name": "Sim Racing Telemetry - F1 22",
    "icon": "/cg/sg-kj0531-launch.jpg"
+  },
+  {
+   "id": "60df0744dda2405e36999423",
+   "name": "Sine Mora EX",
+   "icon": null
+  },
+  {
+   "id": "5e99517edda24007d884f605",
+   "name": "Six-Guns: Gang Showdown",
+   "icon": null
+  },
+  {
+   "id": "615c1dbcdda24070db03d763",
+   "name": "Skelattack",
+   "icon": null
+  },
+  {
+   "id": "634d23c4dda2407f442446ae",
+   "name": "Skeletal Avenger",
+   "icon": null
+  },
+  {
+   "id": "60f960d3dda2405bdf27c6b4",
+   "name": "SkyDrift",
+   "icon": null
+  },
+  {
+   "id": "59084914b25b237f4a575555",
+   "name": "Skyhill",
+   "icon": null
+  },
+  {
+   "id": "625e70a5dda240163ed5d0b4",
+   "name": "Skylar & Plux: Adventure On Clover Island",
+   "icon": null
+  },
+  {
+   "id": "678a747e32113a64864e56f7",
+   "name": "Sleeping Dogs: Definitive Edition",
+   "icon": null
+  },
+  {
+   "id": "628df412dda240499915775d",
+   "name": "Slide Stars",
+   "icon": null
+  },
+  {
+   "id": "67fe854e269e082873178fdd",
+   "name": "Slime Heroes",
+   "icon": null
   },
   {
    "id": "jy0559",
@@ -1112,8 +4572,38 @@
    "icon": "/cg/sg-jy0559-grid.webp"
   },
   {
-   "id": "wl-small-project",
-   "name": "Small Project",
+   "id": "ss-sly-spy-secret-agent",
+   "name": "Sly Spy: Secret Agent",
+   "icon": null
+  },
+  {
+   "id": "6925abfb32113ade28da3ce7",
+   "name": "Small Spaces",
+   "icon": null
+  },
+  {
+   "id": "ss-smoke-and-sacrifice",
+   "name": "Smoke and Sacrifice",
+   "icon": null
+  },
+  {
+   "id": "6582c601dda2405deb0802a8",
+   "name": "Smurfs Kart",
+   "icon": null
+  },
+  {
+   "id": "5cd14e3ddda24018b4bb3d11",
+   "name": "Sniper Ghost Warrior 2",
+   "icon": null
+  },
+  {
+   "id": "5cc6e9aedda24018b4bb2baa",
+   "name": "Sniper Ghost Warrior 3",
+   "icon": null
+  },
+  {
+   "id": "650ac85edda2406a546cd4c0",
+   "name": "Sniper Ghost Warrior Contracts",
    "icon": null
   },
   {
@@ -1127,14 +4617,124 @@
    "icon": "/cg/snow-the-ultimate-edition-launch.jpg"
   },
   {
+   "id": "ss-snow-bros",
+   "name": "Snow Bros",
+   "icon": null
+  },
+  {
+   "id": "5d7108bbdda24001e31a85f5",
+   "name": "Snow Moto Racing Freedom",
+   "icon": null
+  },
+  {
+   "id": "5ff6c53adda24027df098b01",
+   "name": "Sol705",
+   "icon": null
+  },
+  {
+   "id": "691ae9a9269e08cbbc2a2485",
+   "name": "Song of Farca",
+   "icon": null
+  },
+  {
+   "id": "672c725a7435738f33cb87d9",
+   "name": "Song Of The Prairie",
+   "icon": null
+  },
+  {
+   "id": "6a390343b945d688576e62d4",
+   "name": "Sophia the Traveler",
+   "icon": null
+  },
+  {
+   "id": "ss-soul-warriors",
+   "name": "Soul Warriors",
+   "icon": null
+  },
+  {
+   "id": "67a23cb4269e0887b8344b12",
+   "name": "Soulstice",
+   "icon": null
+  },
+  {
+   "id": "61371a22dda2401eec03044f",
+   "name": "Space Cows",
+   "icon": null
+  },
+  {
+   "id": "ss-space-invaders",
+   "name": "Space Invaders",
+   "icon": null
+  },
+  {
    "id": "670fb47dec46cadc258453b6",
    "name": "Space Prison",
    "icon": "/cg/space-prison-launch.jpg"
   },
   {
+   "id": "60bf5eefdda2401bab0e4554",
+   "name": "Space Robinson: Hardcore Roguelike Action",
+   "icon": null
+  },
+  {
+   "id": "6346db21dda24055af0bc03b",
+   "name": "Sparkle 2",
+   "icon": null
+  },
+  {
+   "id": "6347df33dda2405b57f578ab",
+   "name": "Sparkle Unleashed",
+   "icon": null
+  },
+  {
+   "id": "ss-special-criminal-investigation",
+   "name": "Special Criminal Investigation",
+   "icon": null
+  },
+  {
    "id": "6311fe4fdda240640b3801c5",
    "name": "Speed Limit",
    "icon": "/cg/speed-limit-launch.jpg"
+  },
+  {
+   "id": "ss-spells-and-secrets",
+   "name": "Spells and Secrets",
+   "icon": null
+  },
+  {
+   "id": "634eaaa4dda24050b4d05e82",
+   "name": "Spellspire",
+   "icon": null
+  },
+  {
+   "id": "ss-spheroids",
+   "name": "Spheroids",
+   "icon": null
+  },
+  {
+   "id": "5d1c906ddda2400d67696573",
+   "name": "Spike Volleyball",
+   "icon": null
+  },
+  {
+   "id": "ss-spin-master-miracle-adventure",
+   "name": "Spin Master / Miracle Adventure",
+   "icon": null
+  },
+  {
+   "id": "63a184f6dda2404f8a05bb78",
+   "name": "Spirit of the Island",
+   "icon": null
+  },
+  {
+   "id": "60c22d34dda2407ee76c9fa9",
+   "name": "SPITLINGS",
+   "icon": null
+  },
+  {
+   "id": "ss-splatter-house",
+   "name": "Splatter House",
+   "icon": null
   },
   {
    "id": "kj0161",
@@ -1147,9 +4747,84 @@
    "icon": "/cg/sg-kj0150-launch.jpg"
   },
   {
+   "id": "63f5e405dda240757150734f",
+   "name": "Star Renegades",
+   "icon": null
+  },
+  {
+   "id": "633159a8dda2405e201f5423",
+   "name": "Star Wolves",
+   "icon": null
+  },
+  {
+   "id": "633177e8dda2405e201f545c",
+   "name": "Star Wolves 2",
+   "icon": null
+  },
+  {
+   "id": "63288f5ddda2401a513983c9",
+   "name": "Star Wolves 3: Civil War",
+   "icon": null
+  },
+  {
+   "id": "67ef8d29b945d658e614af3a",
+   "name": "StarCrossed",
+   "icon": null
+  },
+  {
    "id": "jy0229",
    "name": "Stardew Valley",
    "icon": "/cg/sg-jy0229-grid.jpg"
+  },
+  {
+   "id": "66e7d9af32113a1d7bc85650",
+   "name": "Starsand",
+   "icon": null
+  },
+  {
+   "id": "5e20547edda24072b193bd10",
+   "name": "State of Mind",
+   "icon": null
+  },
+  {
+   "id": "5c177defdda240670a397b9b",
+   "name": "Stealth Bastard Deluxe",
+   "icon": null
+  },
+  {
+   "id": "5c177cdfdda240670a397b94",
+   "name": "Stealth Inc. 2: A Game of Clones",
+   "icon": null
+  },
+  {
+   "id": "6a2bf624269e08c65602da1e",
+   "name": "SteamWorld Build",
+   "icon": null
+  },
+  {
+   "id": "6a3006b9b945d6f190106331",
+   "name": "SteamWorld Dig",
+   "icon": null
+  },
+  {
+   "id": "6a2c2689ec46ca34dd410320",
+   "name": "SteamWorld Dig 2",
+   "icon": null
+  },
+  {
+   "id": "6a3007d2ec46ca97f21364ea",
+   "name": "SteamWorld Heist",
+   "icon": null
+  },
+  {
+   "id": "6a2ff26e269e08f48ea7edd6",
+   "name": "SteamWorld Heist II",
+   "icon": null
+  },
+  {
+   "id": "6a30077032113a7c7b8f764e",
+   "name": "SteamWorld Quest: Hand of Gilgamech",
+   "icon": null
   },
   {
    "id": "5db991b2dda2404603c1519e",
@@ -1167,9 +4842,19 @@
    "icon": "/cg/sg-kj0322-grid.jpg"
   },
   {
-   "id": "637e1b81dda2403ed11edf4a",
+   "id": "6810a04c269e08f2fa7ddbf0",
+   "name": "Stickin' the Landing",
+   "icon": null
+  },
+  {
+   "id": "ss-stikbold-a-dodgeball-adventure",
    "name": "Stikbold! A Dodgeball Adventure",
-   "icon": "/cg/stikbold-a-dodgeball-adventure-launch.jpg"
+   "icon": null
+  },
+  {
+   "id": "6a2680bdec46ca3cdfed539c",
+   "name": "Stormbridge",
+   "icon": null
   },
   {
    "id": "dg0183",
@@ -1177,9 +4862,39 @@
    "icon": "/cg/sg-dg0183-launch.jpg"
   },
   {
+   "id": "657729b1dda2401bf3f09221",
+   "name": "Strayed Lights",
+   "icon": null
+  },
+  {
+   "id": "ss-street-hoop",
+   "name": "Street Hoop",
+   "icon": null
+  },
+  {
+   "id": "651ada4cdda240020e7ffdf4",
+   "name": "Street Outlaws 2: Winner Takes All",
+   "icon": null
+  },
+  {
+   "id": "ss-strikers-edge",
+   "name": "Strikers Edge",
+   "icon": null
+  },
+  {
+   "id": "69ef0d62ec46cac69b64cdd7",
+   "name": "STUFFED",
+   "icon": null
+  },
+  {
    "id": "ng_stumble_guys",
    "name": "Stumble Guys",
    "icon": "/cg/ng-stumble-guys-launch.jpg"
+  },
+  {
+   "id": "61a5f139dda240013e03060f",
+   "name": "Stunt Kite Party",
+   "icon": null
   },
   {
    "id": "5c9ccb10dda24034ea6bcbb3",
@@ -1187,9 +4902,34 @@
    "icon": "/cg/styx-master-of-shadows-launch.jpg"
   },
   {
+   "id": "5a781c1eb25b232ae37b229e",
+   "name": "Subject 13",
+   "icon": null
+  },
+  {
    "id": "kj0025",
    "name": "Subnautica Zero",
    "icon": "/cg/sg-kj0025-launch.webp"
+  },
+  {
+   "id": "604f6bccdda2404085593619",
+   "name": "Sudden Strike 4",
+   "icon": null
+  },
+  {
+   "id": "5bdc7790dda24052cecc3c79",
+   "name": "Sumico",
+   "icon": null
+  },
+  {
+   "id": "ss-sunset-riders",
+   "name": "Sunset Riders",
+   "icon": null
+  },
+  {
+   "id": "65c5dd74dda24059eec4c7dc",
+   "name": "Super Adventure Hand",
+   "icon": null
   },
   {
    "id": "kj0171",
@@ -1197,9 +4937,54 @@
    "icon": "/cg/sg-kj0171-grid.jpg"
   },
   {
+   "id": "6a4656dcec46ca3f2da2b9d0",
+   "name": "Super Catboy",
+   "icon": null
+  },
+  {
+   "id": "652d27e2dda2406baa04a168",
+   "name": "SUPER CRAZY RHYTHM CASTLE",
+   "icon": null
+  },
+  {
+   "id": "ss-super-dodge-ball",
+   "name": "Super Dodge Ball",
+   "icon": null
+  },
+  {
+   "id": "6080270fdda2400351939656",
+   "name": "Super Dungeon Bros",
+   "icon": null
+  },
+  {
+   "id": "ss-super-mombo-quest",
+   "name": "Super Mombo Quest",
+   "icon": null
+  },
+  {
+   "id": "ss-super-toy-cars",
+   "name": "Super Toy Cars",
+   "icon": null
+  },
+  {
+   "id": "ss-super-volley-91",
+   "name": "Super Volley 91",
+   "icon": null
+  },
+  {
    "id": "jy0482",
    "name": "SUPERHOT: Mind Control Delete",
    "icon": "/cg/sg-jy0482-grid.webp"
+  },
+  {
+   "id": "5b16fd7fdda24053731247b9",
+   "name": "Superior Soldiers",
+   "icon": null
+  },
+  {
+   "id": "ss-superman",
+   "name": "Superman",
+   "icon": null
   },
   {
    "id": "kp0203",
@@ -1212,14 +4997,164 @@
    "icon": "/cg/surf-world-series-launch.jpg"
   },
   {
+   "id": "69c1678c32113a00949a171b",
+   "name": "Survive the Fall",
+   "icon": null
+  },
+  {
+   "id": "659c2212dda2404642477cd3",
+   "name": "Survivor - Castaway Island",
+   "icon": null
+  },
+  {
+   "id": "626f9faddda2405e1bcd8294",
+   "name": "Sword Legacy: Omen",
+   "icon": null
+  },
+  {
+   "id": "58774d3059a8c724dc93bb5b",
+   "name": "Syberia",
+   "icon": null
+  },
+  {
+   "id": "6914805fec46caaee15e0f43",
+   "name": "Syberia - Remastered",
+   "icon": null
+  },
+  {
+   "id": "58ef8fb6b25b230a4fa7ce9f",
+   "name": "Syberia 2",
+   "icon": null
+  },
+  {
+   "id": "5d13747ddda2400d67695c63",
+   "name": "Syberia 3",
+   "icon": null
+  },
+  {
+   "id": "639836ecdda2407b467a0701",
+   "name": "Syberia: The World Before",
+   "icon": null
+  },
+  {
+   "id": "ss-synthetik-legion-rising",
+   "name": "Synthetik: Legion Rising",
+   "icon": null
+  },
+  {
+   "id": "6a6cb90eb945d6ad524914c8",
+   "name": "System Shock",
+   "icon": null
+  },
+  {
+   "id": "6a6a11c8ec46ca2b9b628be0",
+   "name": "System Shock 2: 25th Anniversary Remaster",
+   "icon": null
+  },
+  {
+   "id": "63fcd1e5dda2407571507aaa",
+   "name": "Tails Noir",
+   "icon": null
+  },
+  {
+   "id": "63fdbb9bdda2403be6ccb5b1",
+   "name": "Tails Noir Preludes",
+   "icon": null
+  },
+  {
+   "id": "650b02f9dda24005ffe8eec4",
+   "name": "Tails of Iron",
+   "icon": null
+  },
+  {
+   "id": "6a39541232113a159746523b",
+   "name": "Tales of the Neon Sea",
+   "icon": null
+  },
+  {
+   "id": "ss-tandem-a-tale-of-shadows",
+   "name": "Tandem: A Tale of Shadows",
+   "icon": null
+  },
+  {
+   "id": "ss-tapper",
+   "name": "Tapper",
+   "icon": null
+  },
+  {
    "id": "kp0232",
    "name": "TCG Card Shop",
    "icon": "/cg/sg-kp0232-launch.webp"
   },
   {
+   "id": "67ef8ea4ec46cafe7b981430",
+   "name": "Teacup",
+   "icon": null
+  },
+  {
+   "id": "69e2013932113a573fb11752",
+   "name": "Techno Banter",
+   "icon": null
+  },
+  {
+   "id": "ss-teenage-mutant-hero-turtles",
+   "name": "Teenage Mutant Hero Turtles",
+   "icon": null
+  },
+  {
+   "id": "ss-tempest",
+   "name": "Tempest",
+   "icon": null
+  },
+  {
+   "id": "6802764332113a0b10b54a45",
+   "name": "Ten Dates",
+   "icon": null
+  },
+  {
+   "id": "634fbfe2dda2406688392222",
+   "name": "Tennis in the Face",
+   "icon": null
+  },
+  {
+   "id": "5b87a688dda24039e10c5631",
+   "name": "Tennis World Tour",
+   "icon": null
+  },
+  {
+   "id": "5fe0cc3ddda240361d7d18eb",
+   "name": "Tennis World Tour 2",
+   "icon": null
+  },
+  {
    "id": "jy0105",
    "name": "Terminator: Resistance",
    "icon": "/cg/sg-jy0105-grid.webp"
+  },
+  {
+   "id": "630e23a3dda240213d984e6a",
+   "name": "Terraformers",
+   "icon": null
+  },
+  {
+   "id": "63e39ee9dda2406e27106762",
+   "name": "Terrain of Magical Expertise",
+   "icon": null
+  },
+  {
+   "id": "634676c4dda240416b3a05d4",
+   "name": "Tesla Force",
+   "icon": null
+  },
+  {
+   "id": "63482806dda2405b57f578f1",
+   "name": "Tesla vs Lovecraft",
+   "icon": null
+  },
+  {
+   "id": "ss-tetris",
+   "name": "Tetris",
+   "icon": null
   },
   {
    "id": "jy0459",
@@ -1237,6 +5172,31 @@
    "icon": null
   },
   {
+   "id": "5ac77573dda24067712fd2b7",
+   "name": "The Blue Flamingo",
+   "icon": null
+  },
+  {
+   "id": "62b9adbfdda2401e4c720b0a",
+   "name": "The Bluecoats: North & South",
+   "icon": null
+  },
+  {
+   "id": "6363cbb9dda2405a9865dcf8",
+   "name": "The Book of Desires",
+   "icon": null
+  },
+  {
+   "id": "69d76be132113a64ad848b5f",
+   "name": "The Bookwalker: Thief of Tales",
+   "icon": null
+  },
+  {
+   "id": "589addbf59a8c72d6b2d79d1",
+   "name": "The Bridge",
+   "icon": null
+  },
+  {
    "id": "68011bd0ec46ca9f2b5efc94",
    "name": "The Bunker",
    "icon": "/cg/the-bunker-launch.jpg"
@@ -1247,9 +5207,49 @@
    "icon": "/cg/sg-kj0483-launch.jpg"
   },
   {
+   "id": "64818f02dda24050436d1834",
+   "name": "The Catch: Carp & Coarse Fishing",
+   "icon": null
+  },
+  {
+   "id": "66d8715fec46ca2543e8ea7d",
+   "name": "The Citadel",
+   "icon": null
+  },
+  {
+   "id": "ss-the-cliffhanger-edward-randy",
+   "name": "The Cliffhanger - Edward Randy",
+   "icon": null
+  },
+  {
    "id": "67f9086374357368da39f14b",
    "name": "The Complex",
    "icon": "/cg/the-complex-launch.jpg"
+  },
+  {
+   "id": "644101e0dda24074cd71f491",
+   "name": "The Crackpet Show",
+   "icon": null
+  },
+  {
+   "id": "64ac0e16dda24030bb4685d9",
+   "name": "The Crown of Wu",
+   "icon": null
+  },
+  {
+   "id": "65defc4edda2405a28110946",
+   "name": "The Cub",
+   "icon": null
+  },
+  {
+   "id": "6009a1c3dda2400edfdceb97",
+   "name": "The Dark Eye: Chains of Satinav",
+   "icon": null
+  },
+  {
+   "id": "57f76d1059a8c731cb3d3486",
+   "name": "The Dark Eye: Memoria",
+   "icon": null
   },
   {
    "id": "5f55e120dda24015013cc9e7",
@@ -1257,8 +5257,13 @@
    "icon": "/cg/the-descendant-complete-season-episodes-1-5-launch.jpg"
   },
   {
-   "id": "wl-skyrim",
-   "name": "The Elder Scrolls V: Skyrim",
+   "id": "6390b06fdda240467246ef90",
+   "name": "The Escapists 2",
+   "icon": null
+  },
+  {
+   "id": "607fdb41dda2402d76311041",
+   "name": "The Falconeer: Revolution Remaster",
    "icon": null
   },
   {
@@ -1272,9 +5277,29 @@
    "icon": "/cg/sg-bs0023-launch.webp"
   },
   {
+   "id": "ss-the-forgotten-city",
+   "name": "The Forgotten City",
+   "icon": null
+  },
+  {
+   "id": "600aa2c8dda2400edfdcefb4",
+   "name": "The Franz Kafka Videogame",
+   "icon": null
+  },
+  {
    "id": "69dfb2f2b945d60b62f12421",
    "name": "The Gap",
    "icon": "/cg/the-gap-launch.jpg"
+  },
+  {
+   "id": "6a300d9232113a7c7b8f7654",
+   "name": "The Gunk",
+   "icon": null
+  },
+  {
+   "id": "65d7468adda24071a56b0b21",
+   "name": "The Hong Kong Massacre",
+   "icon": null
   },
   {
    "id": "67fd07c932113a309389279a",
@@ -1282,9 +5307,34 @@
    "icon": "/cg/the-isle-tide-hotel-launch.jpg"
   },
   {
+   "id": "650464b6dda2407e98275dbc",
+   "name": "The Jackbox Party Starter",
+   "icon": null
+  },
+  {
    "id": "dg0174",
    "name": "THE KING OF FIGHTERS XV",
    "icon": "/cg/sg-dg0174-grid.webp"
+  },
+  {
+   "id": "60ebe8e9dda2406441fb722f",
+   "name": "The King's Bird",
+   "icon": null
+  },
+  {
+   "id": "ss-the-last-blade",
+   "name": "The Last Blade",
+   "icon": null
+  },
+  {
+   "id": "58595dbe59a8c74080c94c7d",
+   "name": "The Last Express",
+   "icon": null
+  },
+  {
+   "id": "6a2961cd269e08025b1450db",
+   "name": "The Last Gas Station",
+   "icon": null
   },
   {
    "id": "dg0315",
@@ -1292,9 +5342,34 @@
    "icon": "/cg/sg-dg0315-launch.jpg"
   },
   {
+   "id": "59084245b25b237f4a57552e",
+   "name": "The Last Tinker : City of Colors",
+   "icon": null
+  },
+  {
+   "id": "68ef8bea32113aa4869c3167",
+   "name": "The Last Worker",
+   "icon": null
+  },
+  {
+   "id": "6997420232113ad3b3f9a530",
+   "name": "The Legend of Khiimori (Early Access)",
+   "icon": null
+  },
+  {
    "id": "jy0408",
    "name": "The Legend of Zelda: Breath of the Wild",
    "icon": "/cg/sg-jy0408-grid.webp"
+  },
+  {
+   "id": "5fd24e6bdda2407d48d1b1d5",
+   "name": "The Lion's Song",
+   "icon": null
+  },
+  {
+   "id": "5c177c4adda240670a397b8c",
+   "name": "The Little Acre",
+   "icon": null
   },
   {
    "id": "kj0202",
@@ -1302,9 +5377,109 @@
    "icon": "/cg/sg-kj0202-grid.jpg"
   },
   {
+   "id": "600adc82dda2400edfdcf15e",
+   "name": "The Long Journey Home",
+   "icon": null
+  },
+  {
+   "id": "66d71c1b269e08b454eca7cf",
+   "name": "The Longest Road on Earth",
+   "icon": null
+  },
+  {
+   "id": "6704f457a3e5fc0549b725a5",
+   "name": "The Lullaby of Life",
+   "icon": null
+  },
+  {
+   "id": "6405aaa4dda2404885008bb5",
+   "name": "The Medium",
+   "icon": null
+  },
+  {
+   "id": "59082de1b25b237f4a5754ce",
+   "name": "The Night of the Rabbit",
+   "icon": null
+  },
+  {
    "id": "jy0324",
    "name": "The Past Room",
    "icon": "/cg/sg-jy0324-grid.webp"
+  },
+  {
+   "id": "69f8a81732113a87ad0ce93e",
+   "name": "The Prisoning: Fletcher's Quest",
+   "icon": null
+  },
+  {
+   "id": "ss-the-punisher",
+   "name": "The Punisher",
+   "icon": null
+  },
+  {
+   "id": "65845323dda2405deb0803e7",
+   "name": "The Quest For Excalibur - Puy Du Fou",
+   "icon": null
+  },
+  {
+   "id": "68074f4832113a0b10b60b64",
+   "name": "The Shapeshifting Detective",
+   "icon": null
+  },
+  {
+   "id": "63f77553dda24075715076e9",
+   "name": "The Signifier Director's Cut",
+   "icon": null
+  },
+  {
+   "id": "ss-the-simpsons",
+   "name": "The Simpsons",
+   "icon": null
+  },
+  {
+   "id": "60f58e30dda2405a999e6f91",
+   "name": "The Sisters - Party of the Year",
+   "icon": null
+  },
+  {
+   "id": "65830dd5dda2405deb080351",
+   "name": "The Sisters 2 - Road to Fame",
+   "icon": null
+  },
+  {
+   "id": "67c950ceb945d650d2a354f2",
+   "name": "The Smurfs - Village Party",
+   "icon": null
+  },
+  {
+   "id": "68b5994332113a846a518e28",
+   "name": "The Smurfs – Dreams",
+   "icon": null
+  },
+  {
+   "id": "657c1a10dda24020deeaace1",
+   "name": "The Smurfs 2 - The Prisoner of the Green Stone",
+   "icon": null
+  },
+  {
+   "id": "6196502edda2405e04a5e979",
+   "name": "The Smurfs: Mission Vileaf",
+   "icon": null
+  },
+  {
+   "id": "5ede5453dda24017fdf924fb",
+   "name": "The Suicide of Rachel Foster",
+   "icon": null
+  },
+  {
+   "id": "5c9cca65dda24034ea6bcbac",
+   "name": "The Technomancer",
+   "icon": null
+  },
+  {
+   "id": "6082c767dda24024e0923c9f",
+   "name": "The Town of Light",
+   "icon": null
   },
   {
    "id": "6012c410dda240263be0041e",
@@ -1317,9 +5492,24 @@
    "icon": "/cg/the-uncertain-light-at-the-end-launch.jpg"
   },
   {
+   "id": "66eae047743573434b2026a0",
+   "name": "The Unicorn Princess",
+   "icon": null
+  },
+  {
    "id": "657718b8dda2401bf3f091fa",
    "name": "The Walking Dead: Destinies",
    "icon": "/cg/the-walking-dead-destinies-launch.jpg"
+  },
+  {
+   "id": "632ab526dda2401a51398497",
+   "name": "The Wanderer: Frankenstein's Creature",
+   "icon": null
+  },
+  {
+   "id": "60095d89dda2400edfdce8f9",
+   "name": "The Whispered World Special Edition",
+   "icon": null
   },
   {
    "id": "jy0091",
@@ -1327,14 +5517,104 @@
    "icon": "/cg/sg-jy0091-grid.jpg"
   },
   {
+   "id": "636514dedda24003a52f8642",
+   "name": "Theatre of War 2: Africa 1943",
+   "icon": null
+  },
+  {
+   "id": "6368c773dda2401f1081a678",
+   "name": "Theatre of War 3: Korea",
+   "icon": null
+  },
+  {
+   "id": "68f8e74132113a146c2ce952",
+   "name": "They Always Run",
+   "icon": null
+  },
+  {
+   "id": "607442eadda24036ce70c443",
+   "name": "Those Who Remain",
+   "icon": null
+  },
+  {
+   "id": "662fa85edda2406b64375433",
+   "name": "Through the Darkest of Times",
+   "icon": null
+  },
+  {
+   "id": "62bafdb0dda24031f133c3d2",
+   "name": "Through the Woods",
+   "icon": null
+  },
+  {
    "id": "ng_tiktok",
    "name": "TikTok",
    "icon": "/cg/ng-tiktok-launch.jpg"
   },
   {
+   "id": "6193b3d2dda240329b878816",
+   "name": "Time Loader",
+   "icon": null
+  },
+  {
+   "id": "634e58f1dda2403566cdef8e",
+   "name": "Time Recoil",
+   "icon": null
+  },
+  {
+   "id": "5fcf9566dda24019f61dff5c",
+   "name": "Timelie",
+   "icon": null
+  },
+  {
+   "id": "ss-tin-hearts",
+   "name": "Tin Hearts",
+   "icon": null
+  },
+  {
+   "id": "ss-tinker-racers",
+   "name": "Tinker Racers",
+   "icon": null
+  },
+  {
+   "id": "659bf3aedda2404642477c28",
+   "name": "Tintin Reporter - Cigars of the Pharaoh",
+   "icon": null
+  },
+  {
+   "id": "60819283dda24024e09238c8",
+   "name": "Tiny Troopers Joint Ops XL",
+   "icon": null
+  },
+  {
+   "id": "68f5e642ec46cad0be2b86af",
+   "name": "Tiny Troopers: Global Ops",
+   "icon": null
+  },
+  {
+   "id": "69d4e3dfec46cabf5b6aaeaa",
+   "name": "Tinykin",
+   "icon": null
+  },
+  {
    "id": "jy0185",
    "name": "Titanfall 2",
    "icon": "/cg/sg-jy0185-grid.webp"
+  },
+  {
+   "id": "67505e4932113a918a5e36f6",
+   "name": "To the Stars",
+   "icon": null
+  },
+  {
+   "id": "ss-tobla",
+   "name": "Tobla",
+   "icon": null
+  },
+  {
+   "id": "ss-toki",
+   "name": "Toki",
+   "icon": null
   },
   {
    "id": "dg0017",
@@ -1357,6 +5637,51 @@
    "icon": "/cg/sg-bs0048-grid.jpg"
   },
   {
+   "id": "66e009bf32113ab0b723ca5c",
+   "name": "Toodee and Topdee",
+   "icon": null
+  },
+  {
+   "id": "61372f2ddda2401eec03045c",
+   "name": "Tools Up!",
+   "icon": null
+  },
+  {
+   "id": "6a719c8232113a4acf098392",
+   "name": "Totally Reliable Delivery Service",
+   "icon": null
+  },
+  {
+   "id": "67c8067c32113ae4039334a5",
+   "name": "Totally Spies! - Cyber Mission",
+   "icon": null
+  },
+  {
+   "id": "6048a5dedda2404af8bf6f97",
+   "name": "Tour de France 2020",
+   "icon": null
+  },
+  {
+   "id": "67f7c9ec74357368da39dd59",
+   "name": "Townscaper",
+   "icon": null
+  },
+  {
+   "id": "60c32433dda2407ee76ca895",
+   "name": "Townsmen - A Kingdom Rebuilt",
+   "icon": null
+  },
+  {
+   "id": "648c6414dda240460dc20ca0",
+   "name": "Train Sim World® 2",
+   "icon": null
+  },
+  {
+   "id": "64956c9adda240517166198e",
+   "name": "Train Sim World® 3",
+   "icon": null
+  },
+  {
    "id": "jy0435",
    "name": "Transformers: Devastation",
    "icon": "/cg/sg-jy0435-grid.webp"
@@ -1367,14 +5692,109 @@
    "icon": "/cg/sg-jy0018-grid.webp"
   },
   {
+   "id": "604b8fefdda2401f2e322f28",
+   "name": "Tropico 5",
+   "icon": null
+  },
+  {
+   "id": "65000cf6dda2404174efb3f5",
+   "name": "Truck Driver",
+   "icon": null
+  },
+  {
+   "id": "6a26bedc269e08743ab7866e",
+   "name": "Truck Driver: The American Dream",
+   "icon": null
+  },
+  {
+   "id": "ss-truck-racer",
+   "name": "Truck Racer",
+   "icon": null
+  },
+  {
+   "id": "63c8083edda2400f12b81a15",
+   "name": "True Fear: Forsaken Souls Part 1",
+   "icon": null
+  },
+  {
+   "id": "63c93f58dda24047804aa41c",
+   "name": "True Fear: Forsaken Souls Part 2",
+   "icon": null
+  },
+  {
+   "id": "642adb9cdda2406e03b9c3ff",
+   "name": "Truxton",
+   "icon": null
+  },
+  {
+   "id": "5d26e36ddda2400d676972d6",
+   "name": "TT Isle of Man",
+   "icon": null
+  },
+  {
+   "id": "ss-tumblepop",
+   "name": "Tumblepop",
+   "icon": null
+  },
+  {
+   "id": "642ae88adda240664201af32",
+   "name": "Twin Cobra",
+   "icon": null
+  },
+  {
+   "id": "680b98a7269e08c643a36918",
+   "name": "Two Strikes",
+   "icon": null
+  },
+  {
+   "id": "ss-type-rider",
+   "name": "Type: Rider",
+   "icon": null
+  },
+  {
+   "id": "659e9b00dda2406056aaa562",
+   "name": "UFO ROBOT GRENDIZER – The Feast of the Wolves",
+   "icon": null
+  },
+  {
    "id": "dg0248",
    "name": "Uncharted 4",
    "icon": "/cg/sg-dg0248-launch.jpg"
   },
   {
+   "id": "6346afc4dda240416b3a05f1",
+   "name": "Undead Horde",
+   "icon": null
+  },
+  {
+   "id": "67e415c3269e08678651670f",
+   "name": "Under The Waves",
+   "icon": null
+  },
+  {
+   "id": "5b16fe9cdda24053731247bd",
+   "name": "Undercover Cops",
+   "icon": null
+  },
+  {
    "id": "kj0306",
    "name": "Undertale",
    "icon": "/cg/sg-kj0306-launch.webp"
+  },
+  {
+   "id": "62d50df3dda2403472b497d2",
+   "name": "Unknown Fate",
+   "icon": null
+  },
+  {
+   "id": "ss-unlock-the-king",
+   "name": "Unlock the King",
+   "icon": null
+  },
+  {
+   "id": "692f0e9032113afec5aad9a6",
+   "name": "Unpetrified: Echoes of Nature",
+   "icon": null
   },
   {
    "id": "67a24246ec46caced921c844",
@@ -1387,13 +5807,168 @@
    "icon": "/cg/sg-jy0124-grid.webp"
   },
   {
+   "id": "697c636cb945d699b209bf18",
+   "name": "Unusual Findings",
+   "icon": null
+  },
+  {
+   "id": "5db9652cdda2404603c150e6",
+   "name": "Urban Trial Freestyle",
+   "icon": null
+  },
+  {
+   "id": "ss-urban-trial-playground",
+   "name": "Urban Trial Playground",
+   "icon": null
+  },
+  {
+   "id": "60ddc550dda2406960100f4f",
+   "name": "Urban Trial Tricky Deluxe Edition™",
+   "icon": null
+  },
+  {
+   "id": "62bd5352dda2403982133447",
+   "name": "UTOPIA 9 - A Volatile Vacation",
+   "icon": null
+  },
+  {
+   "id": "5b005b74dda2402661a14892",
+   "name": "Uurnog Uurnlimited",
+   "icon": null
+  },
+  {
+   "id": "6a5f8a1132113ab4e54cf7de",
+   "name": "V Rising",
+   "icon": null
+  },
+  {
+   "id": "5e203777dda24072b193bd08",
+   "name": "V-Rally 4",
+   "icon": null
+  },
+  {
+   "id": "5a3cdb30b25b235741d64578",
+   "name": "Valhalla Hills",
+   "icon": null
+  },
+  {
+   "id": "644290fcdda2401ba284abf9",
+   "name": "Valthirian Arc: Hero School Story 2",
+   "icon": null
+  },
+  {
+   "id": "69b7d4eeec46caef00a08fec",
+   "name": "Vampires: Bloodlord Rising",
+   "icon": null
+  },
+  {
+   "id": "5b9bb17bdda240122844907f",
+   "name": "Varion",
+   "icon": null
+  },
+  {
+   "id": "632b0054dda2401a513984ef",
+   "name": "Vectronom",
+   "icon": null
+  },
+  {
+   "id": "66d871d474357327dabd8304",
+   "name": "Velocity Noodle",
+   "icon": null
+  },
+  {
+   "id": "ss-velocity-ultra",
+   "name": "Velocity Ultra",
+   "icon": null
+  },
+  {
+   "id": "6a3d3f6c269e084a94b53ed3",
+   "name": "Verne: The Shape of Fantasy",
+   "icon": null
+  },
+  {
+   "id": "6075ba25dda24040682bdcb8",
+   "name": "Victor Vran Overkill Edition",
+   "icon": null
+  },
+  {
+   "id": "5b16fefcdda24053731247c1",
+   "name": "Vigilante",
+   "icon": null
+  },
+  {
+   "id": "68fa339a32113ae66b02f035",
+   "name": "Viking Brothers 5",
+   "icon": null
+  },
+  {
+   "id": "60508cb7dda2405e2d257363",
+   "name": "Vikings - Wolves of Midgard",
+   "icon": null
+  },
+  {
+   "id": "6363ef9fdda2406e4801d14b",
+   "name": "Viscerafest",
+   "icon": null
+  },
+  {
+   "id": "6524fffddda24005e6367dbf",
+   "name": "Vlad Circus: Descend Into Madness",
+   "icon": null
+  },
+  {
+   "id": "ss-voltaire-the-vegan-vampire",
+   "name": "Voltaire: The Vegan Vampire",
+   "icon": null
+  },
+  {
+   "id": "64931380dda24028b4bcbec6",
+   "name": "Voodolls",
+   "icon": null
+  },
+  {
+   "id": "60926af1dda2402780bc0d81",
+   "name": "Vostok Inc.",
+   "icon": null
+  },
+  {
+   "id": "65e1e7d6dda24066a10bc59b",
+   "name": "Wall World",
+   "icon": null
+  },
+  {
+   "id": "6915d69832113af6750ce2db",
+   "name": "Wall World 2",
+   "icon": null
+  },
+  {
+   "id": "69303c2d32113a4821e47a93",
+   "name": "Wanderlust: Transsiberian",
+   "icon": null
+  },
+  {
+   "id": "6937f51f269e0871afe9b345",
+   "name": "Wanderlust: Travel Stories",
+   "icon": null
+  },
+  {
+   "id": "650462fadda2407e98275dad",
+   "name": "War Thunder",
+   "icon": null
+  },
+  {
    "id": "bs0042",
    "name": "War Thunder (Steam)",
    "icon": "/cg/sg-bs0042-launch.jpg"
   },
   {
-   "id": "wl-warframe",
-   "name": "Warframe",
+   "id": "5df0ba42dda2401c68870972",
+   "name": "Warhammer: Chaosbane",
+   "icon": null
+  },
+  {
+   "id": "60ed3beedda2406441fb7646",
+   "name": "Warshmallows",
    "icon": null
   },
   {
@@ -1407,14 +5982,69 @@
    "icon": "/cg/sg-dg0159-launch.jpg"
   },
   {
+   "id": "6a315ebeb945d6cf23391a88",
+   "name": "Wavetale",
+   "icon": null
+  },
+  {
+   "id": "ss-way-down",
+   "name": "Way Down",
+   "icon": null
+  },
+  {
    "id": "6634ff9bdda24066b733c6ba",
    "name": "WE ARE FOOTBALL 2024",
    "icon": "/cg/we-are-football-2024-launch.jpg"
   },
   {
+   "id": "6436a75adda2406a7df70723",
+   "name": "We Are Screwed!",
+   "icon": null
+  },
+  {
+   "id": "67ef901a269e085dc5c19bcb",
+   "name": "We should talk.",
+   "icon": null
+  },
+  {
+   "id": "58e2739eb25b237a9bc38ee0",
+   "name": "Weather Lord: Legendary Hero!",
+   "icon": null
+  },
+  {
+   "id": "69393b5bb945d66bb7880469",
+   "name": "Werewolf: The Apocalypse — Heart of the Forest",
+   "icon": null
+  },
+  {
+   "id": "63f8b32bdda2407571507918",
+   "name": "West of Dead",
+   "icon": null
+  },
+  {
+   "id": "6736f7b9a3e5fccc747578dd",
+   "name": "Whacking Hell!",
+   "icon": null
+  },
+  {
+   "id": "62bdbbaadda24039821334d0",
+   "name": "What Lies in the Multiverse",
+   "icon": null
+  },
+  {
    "id": "jy0157",
    "name": "What Remains of Edith Finch",
    "icon": "/cg/sg-jy0157-grid.jpg"
+  },
+  {
+   "id": "ss-when-ski-lifts-go-wrong",
+   "name": "When Ski Lifts Go Wrong",
+   "icon": null
+  },
+  {
+   "id": "634525e9dda2402809bec10c",
+   "name": "Whipseey and the Lost Atlas",
+   "icon": null
   },
   {
    "id": "66d710ccec46ca74265a50e5",
@@ -1427,14 +6057,69 @@
    "icon": "/cg/who-pressed-mute-on-uncle-marcus-launch.jpg"
   },
   {
-   "id": "wl-widelands",
-   "name": "Widelands",
+   "id": "5fa96a03dda240488a725221",
+   "name": "Who Wants to Be a Millionaire?",
+   "icon": null
+  },
+  {
+   "id": "67861bc8ec46ca67b4f96540",
+   "name": "Wild Bastards",
+   "icon": null
+  },
+  {
+   "id": "5e987ab0dda2403a7f3317ff",
+   "name": "Wild Blood",
+   "icon": null
+  },
+  {
+   "id": "69b97df632113a968295b4fe",
+   "name": "Wild West Legacy",
+   "icon": null
+  },
+  {
+   "id": "69b96bdd269e08552e1f8a1e",
+   "name": "Wild West Supermarket Simulator",
+   "icon": null
+  },
+  {
+   "id": "ss-willow",
+   "name": "Willow",
+   "icon": null
+  },
+  {
+   "id": "60069c88dda240244565c238",
+   "name": "Willy Morgan and the Curse of Bone Town",
+   "icon": null
+  },
+  {
+   "id": "ss-windjammers-flying-power-disc",
+   "name": "Windjammers / Flying Power Disc",
+   "icon": null
+  },
+  {
+   "id": "691adc5832113acf6e2988ec",
+   "name": "Windstorm: Start of a Great Friendship - Remastered",
+   "icon": null
+  },
+  {
+   "id": "633456b1dda24048e6d3f990",
+   "name": "Winter Ember",
    "icon": null
   },
   {
    "id": "jy0122",
    "name": "Wizard of Legend",
    "icon": "/cg/sg-jy0122-grid.webp"
+  },
+  {
+   "id": "ss-wizard-of-wor",
+   "name": "Wizard of Wor",
+   "icon": null
+  },
+  {
+   "id": "69412b0dec46cab8ff139cad",
+   "name": "Wobbly Life",
+   "icon": null
   },
   {
    "id": "kj0238",
@@ -1447,14 +6132,119 @@
    "icon": "/cg/sg-bs0036-launch.webp"
   },
   {
+   "id": "63f63937dda240757150748f",
+   "name": "Wolfstride",
+   "icon": null
+  },
+  {
+   "id": "ss-wonder-boy",
+   "name": "Wonder Boy",
+   "icon": null
+  },
+  {
+   "id": "5e9981d1dda24007d884f613",
+   "name": "Wonder Zoo - Animal rescue!",
+   "icon": null
+  },
+  {
+   "id": "5ee89997dda2403e97bbc4d0",
+   "name": "Worms W.M.D",
+   "icon": null
+  },
+  {
+   "id": "5c642e52dda2400401337baa",
+   "name": "WRC 7",
+   "icon": null
+  },
+  {
+   "id": "5f5a3099dda2405ea95d2773",
+   "name": "WRC 8",
+   "icon": null
+  },
+  {
+   "id": "5fe0c0dcdda240361d7d18e1",
+   "name": "WRC 9",
+   "icon": null
+  },
+  {
+   "id": "6501c098dda2407e98275aba",
+   "name": "Wuppo: Definitive Edition",
+   "icon": null
+  },
+  {
+   "id": "ss-wwf-wrestlefest",
+   "name": "WWF WrestleFest",
+   "icon": null
+  },
+  {
+   "id": "69c0ffc7b945d6b3155d36d6",
+   "name": "Wytchwood",
+   "icon": null
+  },
+  {
    "id": "kj0495",
    "name": "X-Plane 11",
    "icon": "/cg/sg-kj0495-launch.jpg"
   },
   {
+   "id": "634ebf16dda24050b4d05ea8",
+   "name": "Xenoraid: The First Space War",
+   "icon": null
+  },
+  {
+   "id": "6488882bdda240460dc20959",
+   "name": "XIII",
+   "icon": null
+  },
+  {
    "id": "dg0639",
    "name": "Yandere Simulator",
    "icon": "/cg/sg-dg0639-launch.webp"
+  },
+  {
+   "id": "5a8e97a2b25b237bd4241384",
+   "name": "Yesterday Origins",
+   "icon": null
+  },
+  {
+   "id": "634415a3dda2402809bec0a5",
+   "name": "YesterMorrow",
+   "icon": null
+  },
+  {
+   "id": "627b85e6dda24057f2facecd",
+   "name": "Yoku's Island Express",
+   "icon": null
+  },
+  {
+   "id": "ss-yono-and-the-celestial-elephants",
+   "name": "Yono and the Celestial Elephants",
+   "icon": null
+  },
+  {
+   "id": "5ee8bfb5dda2403e97bbc6d6",
+   "name": "Yooka-Laylee",
+   "icon": null
+  },
+  {
+   "id": "638710e6dda2403af08e3795",
+   "name": "Yooka-Laylee and the Impossible Lair",
+   "icon": null
+  },
+  {
+   "id": "ss-zen-chess-mate-in-one",
+   "name": "Zen Chess: Mate in One",
+   "icon": null
+  },
+  {
+   "id": "642bd686dda240664201b091",
+   "name": "Zero Wing",
+   "icon": null
+  },
+  {
+   "id": "ss-ziggurat",
+   "name": "Ziggurat",
+   "icon": null
   },
   {
    "id": "kp0208",
